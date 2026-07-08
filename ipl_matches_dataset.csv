@@ -1,0 +1,1063 @@
+match_id,season,date,city,venue,team1,team2,toss_winner,toss_decision,team1_score,team1_wickets,team2_score,team2_wickets,winner,loser,win_margin_type,win_margin
+1,2008,2008-04-09,Kolkata,Eden Gardens,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,bat,152,3,148,5,Kolkata Knight Riders,Punjab Kings,runs,4
+2,2008,2008-05-21,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,bat,117,7,170,5,Rajasthan Royals,Chennai Super Kings,wickets,2
+3,2008,2008-05-11,Mohali,"PCA Stadium, Mohali",Punjab Kings,Rajasthan Royals,Punjab Kings,field,126,8,182,6,Punjab Kings,Rajasthan Royals,runs,56
+4,2008,2008-03-07,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,bat,145,2,128,7,Rajasthan Royals,Mumbai Indians,wickets,5
+5,2008,2008-03-24,Mohali,Eden Gardens,Chennai Super Kings,Royal Challengers Bengaluru,Chennai Super Kings,field,138,9,151,4,Royal Challengers Bengaluru,Chennai Super Kings,wickets,3
+6,2008,2008-03-17,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Punjab Kings,Punjab Kings,field,153,8,139,7,Chennai Super Kings,Punjab Kings,runs,14
+7,2008,2008-04-13,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Punjab Kings,Rajasthan Royals,field,180,4,151,4,Rajasthan Royals,Punjab Kings,wickets,2
+8,2008,2008-05-18,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,200,10,151,2,Rajasthan Royals,Sunrisers Hyderabad,runs,49
+9,2008,2008-05-24,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,bat,159,8,153,4,Sunrisers Hyderabad,Kolkata Knight Riders,wickets,1
+10,2008,2008-03-12,Delhi,Arun Jaitley Stadium,Delhi Capitals,Chennai Super Kings,Delhi Capitals,field,133,3,183,6,Chennai Super Kings,Delhi Capitals,runs,50
+11,2008,2008-04-27,Mohali,"PCA Stadium, Mohali",Punjab Kings,Mumbai Indians,Punjab Kings,bat,226,9,186,2,Mumbai Indians,Punjab Kings,runs,40
+12,2008,2008-05-25,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,bat,181,3,163,3,Rajasthan Royals,Kolkata Knight Riders,wickets,2
+13,2008,2008-05-25,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Royal Challengers Bengaluru,Royal Challengers Bengaluru,bat,125,4,142,6,Royal Challengers Bengaluru,Rajasthan Royals,wickets,4
+14,2008,2008-04-04,Delhi,Arun Jaitley Stadium,Delhi Capitals,Punjab Kings,Delhi Capitals,bat,154,8,183,7,Punjab Kings,Delhi Capitals,wickets,9
+15,2008,2008-03-03,Delhi,Arun Jaitley Stadium,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,bat,140,10,121,5,Delhi Capitals,Kolkata Knight Riders,runs,19
+16,2008,2008-05-08,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,field,173,2,150,7,Sunrisers Hyderabad,Rajasthan Royals,runs,23
+17,2008,2008-04-26,Kolkata,Eden Gardens,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,bat,179,4,177,9,Kolkata Knight Riders,Mumbai Indians,runs,2
+18,2008,2008-04-28,Mohali,"PCA Stadium, Mohali",Punjab Kings,Chennai Super Kings,Punjab Kings,field,153,8,146,7,Punjab Kings,Chennai Super Kings,wickets,7
+19,2008,2008-03-07,Delhi,Arun Jaitley Stadium,Delhi Capitals,Rajasthan Royals,Delhi Capitals,field,184,7,131,3,Delhi Capitals,Rajasthan Royals,runs,53
+20,2008,2008-03-15,Mumbai,Wankhede Stadium,Mumbai Indians,Royal Challengers Bengaluru,Mumbai Indians,bat,140,6,133,9,Mumbai Indians,Royal Challengers Bengaluru,runs,7
+21,2008,2008-03-06,Kolkata,Eden Gardens,Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders,field,166,10,183,2,Kolkata Knight Riders,Delhi Capitals,runs,17
+22,2008,2008-04-01,Mumbai,Wankhede Stadium,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,172,8,145,2,Mumbai Indians,Rajasthan Royals,runs,27
+23,2008,2008-03-10,Hyderabad,BRSABV Ekana Stadium,Royal Challengers Bengaluru,Sunrisers Hyderabad,Sunrisers Hyderabad,field,197,10,167,9,Royal Challengers Bengaluru,Sunrisers Hyderabad,runs,30
+24,2008,2008-03-19,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,field,178,10,107,2,Chennai Super Kings,Rajasthan Royals,wickets,1
+25,2008,2008-05-03,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Punjab Kings,Royal Challengers Bengaluru,bat,133,3,116,4,Royal Challengers Bengaluru,Punjab Kings,runs,17
+26,2008,2008-04-22,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,field,167,5,160,2,Chennai Super Kings,Sunrisers Hyderabad,runs,7
+27,2008,2008-04-13,Mumbai,Wankhede Stadium,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,field,147,5,176,7,Chennai Super Kings,Mumbai Indians,runs,29
+28,2008,2008-03-18,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,bat,117,3,147,2,Chennai Super Kings,Sunrisers Hyderabad,wickets,2
+29,2008,2008-03-15,Delhi,Arun Jaitley Stadium,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,176,3,164,5,Delhi Capitals,Sunrisers Hyderabad,wickets,5
+30,2008,2008-03-09,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Delhi Capitals,Delhi Capitals,field,153,10,127,2,Chennai Super Kings,Delhi Capitals,wickets,2
+31,2008,2008-05-11,Mohali,"PCA Stadium, Mohali",Punjab Kings,Kolkata Knight Riders,Punjab Kings,field,163,4,195,6,Kolkata Knight Riders,Punjab Kings,wickets,4
+32,2008,2008-03-01,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Delhi Capitals,Delhi Capitals,field,149,2,140,3,Royal Challengers Bengaluru,Delhi Capitals,wickets,5
+33,2008,2008-05-14,Kolkata,Eden Gardens,Kolkata Knight Riders,Royal Challengers Bengaluru,Kolkata Knight Riders,bat,193,6,153,4,Royal Challengers Bengaluru,Kolkata Knight Riders,wickets,9
+34,2008,2008-04-19,Mumbai,Wankhede Stadium,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,field,154,4,165,10,Mumbai Indians,Sunrisers Hyderabad,runs,11
+35,2008,2008-04-07,Mohali,"PCA Stadium, Mohali",Punjab Kings,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,156,6,153,7,Punjab Kings,Royal Challengers Bengaluru,runs,3
+36,2008,2008-03-26,Kolkata,Eden Gardens,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,bat,161,8,143,4,Kolkata Knight Riders,Rajasthan Royals,runs,18
+37,2008,2008-04-06,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,field,144,7,120,8,Sunrisers Hyderabad,Delhi Capitals,runs,24
+38,2008,2008-03-27,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,field,159,2,122,9,Sunrisers Hyderabad,Mumbai Indians,runs,37
+39,2008,2008-03-25,Delhi,Dr. DY Patil Sports Academy,Punjab Kings,Delhi Capitals,Punjab Kings,bat,167,5,150,8,Punjab Kings,Delhi Capitals,wickets,5
+40,2008,2008-03-09,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,field,160,10,133,7,Sunrisers Hyderabad,Punjab Kings,runs,27
+41,2008,2008-05-17,Mumbai,Wankhede Stadium,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,bat,159,8,172,7,Mumbai Indians,Kolkata Knight Riders,wickets,7
+42,2008,2008-04-14,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Kolkata Knight Riders,Royal Challengers Bengaluru,bat,190,8,176,2,Royal Challengers Bengaluru,Kolkata Knight Riders,runs,14
+43,2008,2008-04-13,Delhi,Arun Jaitley Stadium,Delhi Capitals,Royal Challengers Bengaluru,Royal Challengers Bengaluru,bat,125,3,147,6,Royal Challengers Bengaluru,Delhi Capitals,wickets,7
+44,2008,2008-05-27,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Mumbai Indians,Royal Challengers Bengaluru,field,208,8,177,4,Royal Challengers Bengaluru,Mumbai Indians,wickets,7
+45,2008,2008-05-07,Kolkata,Eden Gardens,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,180,7,154,9,Kolkata Knight Riders,Sunrisers Hyderabad,wickets,8
+46,2008,2008-03-22,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Royal Challengers Bengaluru,Sunrisers Hyderabad,bat,167,6,148,10,Royal Challengers Bengaluru,Sunrisers Hyderabad,wickets,2
+47,2008,2008-04-14,Mumbai,Wankhede Stadium,Mumbai Indians,Delhi Capitals,Mumbai Indians,field,151,2,165,5,Mumbai Indians,Delhi Capitals,wickets,2
+48,2008,2008-04-08,Bengaluru,Eden Gardens,Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,133,4,141,2,Sunrisers Hyderabad,Punjab Kings,runs,8
+49,2008,2008-04-22,Mumbai,Wankhede Stadium,Mumbai Indians,Punjab Kings,Punjab Kings,field,178,5,156,3,Mumbai Indians,Punjab Kings,wickets,3
+50,2008,2008-04-06,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,bat,118,9,147,10,Kolkata Knight Riders,Chennai Super Kings,wickets,9
+51,2008,2008-04-15,Kolkata,Eden Gardens,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,field,157,5,172,6,Chennai Super Kings,Kolkata Knight Riders,wickets,4
+52,2008,2008-03-05,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Chennai Super Kings,Chennai Super Kings,field,170,7,159,10,Royal Challengers Bengaluru,Chennai Super Kings,runs,11
+53,2008,2008-05-15,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,field,155,3,157,8,Rajasthan Royals,Delhi Capitals,wickets,6
+54,2008,2008-04-10,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,field,157,2,170,8,Mumbai Indians,Chennai Super Kings,wickets,1
+55,2008,2008-04-14,Delhi,Arun Jaitley Stadium,Delhi Capitals,Mumbai Indians,Mumbai Indians,bat,140,10,193,5,Mumbai Indians,Delhi Capitals,wickets,4
+56,2008,2008-05-18,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Rajasthan Royals,Rajasthan Royals,field,170,8,167,4,Royal Challengers Bengaluru,Rajasthan Royals,wickets,3
+57,2008,2008-04-06,Mohali,"PCA Stadium, Mohali",Punjab Kings,Delhi Capitals,Delhi Capitals,field,169,2,178,3,Delhi Capitals,Punjab Kings,wickets,3
+58,2008,2008-04-25,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Mumbai Indians,Mumbai Indians,bat,144,9,171,7,Chennai Super Kings,Mumbai Indians,wickets,7
+59,2008,2008-05-03,Delhi,Sawai Mansingh Stadium,Punjab Kings,Chennai Super Kings,Punjab Kings,bat,168,10,133,2,Chennai Super Kings,Punjab Kings,wickets,4
+60,2008,2008-03-05,Delhi,Arun Jaitley Stadium,Delhi Capitals,Mumbai Indians,Delhi Capitals,field,130,5,138,2,Mumbai Indians,Delhi Capitals,runs,8
+61,2009,2009-04-19,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,bat,134,3,143,6,Kolkata Knight Riders,Chennai Super Kings,wickets,4
+62,2009,2009-04-07,Kolkata,Eden Gardens,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,bat,167,9,163,7,Kolkata Knight Riders,Rajasthan Royals,runs,4
+63,2009,2009-05-07,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Punjab Kings,Punjab Kings,field,191,6,171,10,Chennai Super Kings,Punjab Kings,runs,20
+64,2009,2009-03-03,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Kolkata Knight Riders,Kolkata Knight Riders,field,159,5,219,9,Kolkata Knight Riders,Royal Challengers Bengaluru,wickets,8
+65,2009,2009-05-12,Kolkata,Eden Gardens,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,bat,181,6,143,7,Kolkata Knight Riders,Delhi Capitals,wickets,9
+66,2009,2009-03-24,Mohali,"PCA Stadium, Mohali",Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,bat,126,6,141,6,Kolkata Knight Riders,Punjab Kings,wickets,4
+67,2009,2009-05-16,Mumbai,Wankhede Stadium,Mumbai Indians,Punjab Kings,Mumbai Indians,field,176,4,162,5,Mumbai Indians,Punjab Kings,runs,14
+68,2009,2009-04-06,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Delhi Capitals,Delhi Capitals,field,146,5,126,6,Delhi Capitals,Rajasthan Royals,runs,20
+69,2009,2009-05-28,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Mumbai Indians,Royal Challengers Bengaluru,field,148,2,144,10,Royal Challengers Bengaluru,Mumbai Indians,wickets,3
+70,2009,2009-04-06,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,field,149,6,168,9,Kolkata Knight Riders,Rajasthan Royals,wickets,8
+71,2009,2009-05-21,Hyderabad,BRSABV Ekana Stadium,Punjab Kings,Rajasthan Royals,Punjab Kings,field,142,8,170,9,Rajasthan Royals,Punjab Kings,runs,28
+72,2009,2009-03-18,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Royal Challengers Bengaluru,Sunrisers Hyderabad,field,134,6,166,3,Sunrisers Hyderabad,Royal Challengers Bengaluru,runs,32
+73,2009,2009-05-14,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Rajasthan Royals,Royal Challengers Bengaluru,field,183,8,184,9,Rajasthan Royals,Royal Challengers Bengaluru,wickets,5
+74,2009,2009-04-22,Kolkata,Eden Gardens,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,field,139,3,134,5,Kolkata Knight Riders,Sunrisers Hyderabad,runs,5
+75,2009,2009-04-15,Mumbai,Wankhede Stadium,Mumbai Indians,Chennai Super Kings,Mumbai Indians,field,165,3,171,4,Mumbai Indians,Chennai Super Kings,runs,6
+76,2009,2009-05-08,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,176,6,168,6,Rajasthan Royals,Sunrisers Hyderabad,wickets,2
+77,2009,2009-03-02,Bengaluru,Arun Jaitley Stadium,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,194,5,181,4,Delhi Capitals,Sunrisers Hyderabad,wickets,3
+78,2009,2009-04-23,Mumbai,Wankhede Stadium,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,field,158,6,176,9,Kolkata Knight Riders,Mumbai Indians,runs,18
+79,2009,2009-03-20,Kolkata,Eden Gardens,Kolkata Knight Riders,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,168,10,141,10,Royal Challengers Bengaluru,Kolkata Knight Riders,wickets,8
+80,2009,2009-03-22,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Punjab Kings,Punjab Kings,bat,118,6,215,2,Rajasthan Royals,Punjab Kings,runs,97
+81,2009,2009-04-17,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Chennai Super Kings,Royal Challengers Bengaluru,bat,155,6,161,2,Chennai Super Kings,Royal Challengers Bengaluru,runs,6
+82,2009,2009-04-12,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Mumbai Indians,Mumbai Indians,bat,183,8,154,9,Rajasthan Royals,Mumbai Indians,runs,29
+83,2009,2009-04-22,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,bat,162,4,199,7,Sunrisers Hyderabad,Delhi Capitals,wickets,8
+84,2009,2009-04-28,Mumbai,Arun Jaitley Stadium,Chennai Super Kings,Delhi Capitals,Delhi Capitals,bat,164,6,148,7,Chennai Super Kings,Delhi Capitals,runs,16
+85,2009,2009-03-17,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,bat,217,10,200,9,Sunrisers Hyderabad,Rajasthan Royals,wickets,1
+86,2009,2009-03-10,Mohali,"PCA Stadium, Mohali",Punjab Kings,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,120,2,164,5,Royal Challengers Bengaluru,Punjab Kings,wickets,9
+87,2009,2009-03-18,Mohali,"PCA Stadium, Mohali",Punjab Kings,Chennai Super Kings,Chennai Super Kings,field,155,5,123,4,Punjab Kings,Chennai Super Kings,wickets,9
+88,2009,2009-05-27,Mohali,"PCA Stadium, Mohali",Punjab Kings,Mumbai Indians,Punjab Kings,bat,176,3,179,9,Mumbai Indians,Punjab Kings,runs,3
+89,2009,2009-03-15,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,field,157,6,153,8,Sunrisers Hyderabad,Kolkata Knight Riders,wickets,8
+90,2009,2009-04-25,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,bat,168,10,203,4,Chennai Super Kings,Rajasthan Royals,runs,35
+91,2009,2009-04-24,Kolkata,Eden Gardens,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,field,173,10,147,6,Kolkata Knight Riders,Mumbai Indians,runs,26
+92,2009,2009-04-18,Kolkata,Eden Gardens,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,field,131,9,149,10,Chennai Super Kings,Kolkata Knight Riders,wickets,6
+93,2009,2009-04-02,Mumbai,Wankhede Stadium,Mumbai Indians,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,159,5,148,5,Mumbai Indians,Royal Challengers Bengaluru,wickets,4
+94,2009,2009-04-02,Mumbai,Wankhede Stadium,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,69,8,95,8,Sunrisers Hyderabad,Mumbai Indians,runs,26
+95,2009,2009-05-05,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,bat,93,9,121,3,Chennai Super Kings,Sunrisers Hyderabad,wickets,1
+96,2009,2009-04-28,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,field,162,6,155,7,Chennai Super Kings,Sunrisers Hyderabad,wickets,2
+97,2009,2009-05-03,Mohali,"PCA Stadium, Mohali",Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,166,9,211,10,Sunrisers Hyderabad,Punjab Kings,runs,45
+98,2009,2009-05-23,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,143,3,170,8,Royal Challengers Bengaluru,Rajasthan Royals,runs,27
+99,2009,2009-04-14,Kolkata,Wankhede Stadium,Chennai Super Kings,Mumbai Indians,Mumbai Indians,bat,158,7,160,2,Mumbai Indians,Chennai Super Kings,wickets,6
+100,2009,2009-03-20,Delhi,Arun Jaitley Stadium,Delhi Capitals,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,167,4,141,4,Delhi Capitals,Royal Challengers Bengaluru,runs,26
+101,2009,2009-04-09,Bengaluru,Eden Gardens,Mumbai Indians,Delhi Capitals,Delhi Capitals,field,151,4,206,5,Delhi Capitals,Mumbai Indians,wickets,5
+102,2009,2009-04-12,Delhi,Arun Jaitley Stadium,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,field,161,10,172,4,Chennai Super Kings,Delhi Capitals,runs,11
+103,2009,2009-03-08,Jaipur,BRSABV Ekana Stadium,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,field,154,6,164,5,Rajasthan Royals,Delhi Capitals,wickets,8
+104,2009,2009-03-19,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,bat,178,6,152,2,Sunrisers Hyderabad,Punjab Kings,wickets,5
+105,2009,2009-05-07,Mumbai,Arun Jaitley Stadium,Punjab Kings,Delhi Capitals,Delhi Capitals,bat,156,6,185,5,Delhi Capitals,Punjab Kings,wickets,4
+106,2009,2009-05-12,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Punjab Kings,Royal Challengers Bengaluru,field,173,2,182,6,Royal Challengers Bengaluru,Punjab Kings,wickets,1
+107,2009,2009-03-05,Mumbai,Wankhede Stadium,Mumbai Indians,Rajasthan Royals,Mumbai Indians,bat,177,7,144,8,Rajasthan Royals,Mumbai Indians,runs,33
+108,2009,2009-04-24,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,field,164,6,162,4,Chennai Super Kings,Rajasthan Royals,wickets,8
+109,2009,2009-04-03,Chennai,Arun Jaitley Stadium,Chennai Super Kings,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,150,4,185,5,Royal Challengers Bengaluru,Chennai Super Kings,wickets,9
+110,2009,2009-05-13,Delhi,Arun Jaitley Stadium,Delhi Capitals,Punjab Kings,Delhi Capitals,field,184,3,160,9,Delhi Capitals,Punjab Kings,wickets,5
+111,2009,2009-05-03,Delhi,Arun Jaitley Stadium,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,field,156,9,148,2,Delhi Capitals,Kolkata Knight Riders,wickets,4
+112,2009,2009-03-02,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,field,193,6,160,8,Mumbai Indians,Sunrisers Hyderabad,runs,33
+113,2009,2009-04-22,Hyderabad,BRSABV Ekana Stadium,Royal Challengers Bengaluru,Delhi Capitals,Royal Challengers Bengaluru,bat,159,10,130,4,Royal Challengers Bengaluru,Delhi Capitals,wickets,8
+114,2009,2009-03-23,Jaipur,Brabourne Stadium,Delhi Capitals,Mumbai Indians,Delhi Capitals,bat,172,3,157,9,Mumbai Indians,Delhi Capitals,wickets,5
+115,2009,2009-05-12,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Sunrisers Hyderabad,Sunrisers Hyderabad,field,207,5,183,7,Sunrisers Hyderabad,Royal Challengers Bengaluru,runs,24
+116,2009,2009-04-03,Kolkata,Eden Gardens,Kolkata Knight Riders,Punjab Kings,Punjab Kings,field,142,6,133,5,Kolkata Knight Riders,Punjab Kings,runs,9
+117,2009,2009-05-07,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Royal Challengers Bengaluru,Sunrisers Hyderabad,field,174,7,181,5,Sunrisers Hyderabad,Royal Challengers Bengaluru,runs,7
+118,2009,2009-05-01,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,field,140,5,164,7,Rajasthan Royals,Delhi Capitals,runs,24
+119,2009,2009-03-22,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,bat,119,10,198,6,Rajasthan Royals,Sunrisers Hyderabad,runs,79
+120,2009,2009-03-09,Mumbai,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Delhi Capitals,Delhi Capitals,field,146,5,152,7,Delhi Capitals,Royal Challengers Bengaluru,runs,6
+121,2010,2010-05-16,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Kolkata Knight Riders,Royal Challengers Bengaluru,bat,190,7,149,6,Royal Challengers Bengaluru,Kolkata Knight Riders,wickets,3
+122,2010,2010-05-02,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,field,155,3,149,7,Sunrisers Hyderabad,Kolkata Knight Riders,runs,6
+123,2010,2010-04-20,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,120,8,194,7,Royal Challengers Bengaluru,Rajasthan Royals,wickets,1
+124,2010,2010-03-12,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,field,137,5,164,4,Mumbai Indians,Rajasthan Royals,wickets,4
+125,2010,2010-05-20,Mumbai,Wankhede Stadium,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,bat,158,6,149,5,Mumbai Indians,Chennai Super Kings,wickets,9
+126,2010,2010-04-23,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Mumbai Indians,Royal Challengers Bengaluru,bat,172,6,141,2,Mumbai Indians,Royal Challengers Bengaluru,runs,31
+127,2010,2010-03-24,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,175,4,161,4,Chennai Super Kings,Royal Challengers Bengaluru,wickets,2
+128,2010,2010-04-11,Kolkata,Eden Gardens,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,field,151,10,180,5,Kolkata Knight Riders,Sunrisers Hyderabad,wickets,7
+129,2010,2010-03-25,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,141,3,166,2,Sunrisers Hyderabad,Royal Challengers Bengaluru,runs,25
+130,2010,2010-04-07,Mohali,"PCA Stadium, Mohali",Punjab Kings,Kolkata Knight Riders,Punjab Kings,field,142,8,167,9,Punjab Kings,Kolkata Knight Riders,wickets,7
+131,2010,2010-05-10,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Rajasthan Royals,Royal Challengers Bengaluru,field,168,3,215,6,Royal Challengers Bengaluru,Rajasthan Royals,wickets,9
+132,2010,2010-04-07,Mohali,"PCA Stadium, Mohali",Punjab Kings,Rajasthan Royals,Rajasthan Royals,field,212,2,143,2,Rajasthan Royals,Punjab Kings,runs,69
+133,2010,2010-03-13,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Delhi Capitals,Delhi Capitals,field,162,2,158,9,Chennai Super Kings,Delhi Capitals,wickets,3
+134,2010,2010-04-01,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Chennai Super Kings,Royal Challengers Bengaluru,field,146,7,146,3,Royal Challengers Bengaluru,Chennai Super Kings,wickets,1
+135,2010,2010-03-13,Mohali,"PCA Stadium, Mohali",Punjab Kings,Mumbai Indians,Punjab Kings,field,120,8,187,8,Mumbai Indians,Punjab Kings,wickets,5
+136,2010,2010-04-28,Mumbai,Wankhede Stadium,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,201,9,172,7,Mumbai Indians,Sunrisers Hyderabad,runs,29
+137,2010,2010-03-11,Mohali,"PCA Stadium, Mohali",Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,160,3,177,8,Sunrisers Hyderabad,Punjab Kings,wickets,6
+138,2010,2010-04-12,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,bat,135,10,131,10,Rajasthan Royals,Sunrisers Hyderabad,runs,4
+139,2010,2010-03-20,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Punjab Kings,Chennai Super Kings,field,153,4,163,6,Chennai Super Kings,Punjab Kings,runs,10
+140,2010,2010-05-11,Mohali,"PCA Stadium, Mohali",Punjab Kings,Delhi Capitals,Punjab Kings,field,189,9,127,9,Punjab Kings,Delhi Capitals,wickets,6
+141,2010,2010-04-17,Delhi,Arun Jaitley Stadium,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,field,166,6,171,6,Delhi Capitals,Sunrisers Hyderabad,runs,5
+142,2010,2010-05-28,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Delhi Capitals,Delhi Capitals,field,129,7,127,6,Royal Challengers Bengaluru,Delhi Capitals,runs,2
+143,2010,2010-04-20,Jaipur,Holkar Cricket Stadium,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,bat,166,2,170,9,Mumbai Indians,Rajasthan Royals,runs,4
+144,2010,2010-05-21,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,field,161,9,165,3,Sunrisers Hyderabad,Chennai Super Kings,wickets,2
+145,2010,2010-04-12,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Punjab Kings,Royal Challengers Bengaluru,field,124,9,158,10,Royal Challengers Bengaluru,Punjab Kings,runs,34
+146,2010,2010-05-22,Jaipur,Sawai Mansingh Stadium,Punjab Kings,Royal Challengers Bengaluru,Royal Challengers Bengaluru,bat,165,7,167,3,Royal Challengers Bengaluru,Punjab Kings,wickets,2
+147,2010,2010-05-22,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,bat,193,4,188,7,Chennai Super Kings,Rajasthan Royals,runs,5
+148,2010,2010-04-18,Kolkata,Eden Gardens,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,field,172,8,143,4,Kolkata Knight Riders,Chennai Super Kings,runs,29
+149,2010,2010-04-01,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,167,10,194,3,Royal Challengers Bengaluru,Sunrisers Hyderabad,wickets,9
+150,2010,2010-03-05,Mohali,"PCA Stadium, Mohali",Punjab Kings,Chennai Super Kings,Punjab Kings,field,198,7,210,9,Chennai Super Kings,Punjab Kings,runs,12
+151,2010,2010-05-11,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,field,142,3,154,10,Mumbai Indians,Sunrisers Hyderabad,runs,12
+152,2010,2010-04-12,Kolkata,Eden Gardens,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,bat,190,4,179,4,Sunrisers Hyderabad,Chennai Super Kings,wickets,1
+153,2010,2010-05-08,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,field,152,6,155,9,Delhi Capitals,Sunrisers Hyderabad,runs,3
+154,2010,2010-04-25,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,bat,121,5,188,7,Rajasthan Royals,Sunrisers Hyderabad,wickets,8
+155,2010,2010-05-16,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Mumbai Indians,Mumbai Indians,field,184,5,156,4,Mumbai Indians,Chennai Super Kings,wickets,1
+156,2010,2010-03-09,Mohali,"PCA Stadium, Mohali",Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,bat,198,10,161,3,Kolkata Knight Riders,Delhi Capitals,wickets,2
+157,2010,2010-03-14,Delhi,Arun Jaitley Stadium,Delhi Capitals,Chennai Super Kings,Delhi Capitals,field,167,3,186,5,Chennai Super Kings,Delhi Capitals,wickets,6
+158,2010,2010-04-04,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Punjab Kings,Punjab Kings,field,127,7,124,5,Rajasthan Royals,Punjab Kings,runs,3
+159,2010,2010-05-16,Mumbai,Wankhede Stadium,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,field,164,2,159,6,Mumbai Indians,Kolkata Knight Riders,wickets,3
+160,2010,2010-03-18,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,bat,136,2,174,6,Kolkata Knight Riders,Chennai Super Kings,runs,38
+161,2010,2010-03-08,Jaipur,Eden Gardens,Delhi Capitals,Punjab Kings,Delhi Capitals,bat,140,5,170,6,Punjab Kings,Delhi Capitals,runs,30
+162,2010,2010-05-17,Delhi,Arun Jaitley Stadium,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,bat,181,9,163,10,Delhi Capitals,Rajasthan Royals,runs,18
+163,2010,2010-05-14,Mumbai,Wankhede Stadium,Mumbai Indians,Delhi Capitals,Mumbai Indians,field,149,2,155,7,Mumbai Indians,Delhi Capitals,runs,6
+164,2010,2010-04-28,Delhi,Arun Jaitley Stadium,Delhi Capitals,Royal Challengers Bengaluru,Delhi Capitals,bat,153,7,142,3,Royal Challengers Bengaluru,Delhi Capitals,runs,11
+165,2010,2010-04-08,Kolkata,Eden Gardens,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,bat,124,2,133,7,Rajasthan Royals,Kolkata Knight Riders,runs,9
+166,2010,2010-04-18,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,field,160,7,208,4,Chennai Super Kings,Rajasthan Royals,runs,48
+167,2010,2010-03-03,Kolkata,Eden Gardens,Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders,bat,176,9,186,9,Delhi Capitals,Kolkata Knight Riders,runs,10
+168,2010,2010-03-11,Kolkata,Eden Gardens,Kolkata Knight Riders,Punjab Kings,Punjab Kings,bat,155,5,162,2,Kolkata Knight Riders,Punjab Kings,runs,7
+169,2010,2010-05-07,Mohali,"PCA Stadium, Mohali",Mumbai Indians,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,148,10,172,9,Royal Challengers Bengaluru,Mumbai Indians,wickets,1
+170,2010,2010-04-14,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,bat,158,7,109,6,Punjab Kings,Sunrisers Hyderabad,runs,49
+171,2010,2010-05-09,Hyderabad,Brabourne Stadium,Delhi Capitals,Mumbai Indians,Mumbai Indians,field,151,4,111,9,Mumbai Indians,Delhi Capitals,wickets,6
+172,2010,2010-03-03,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field,177,4,166,10,Rajasthan Royals,Kolkata Knight Riders,wickets,6
+173,2010,2010-04-02,Kolkata,Eden Gardens,Kolkata Knight Riders,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,143,8,123,4,Kolkata Knight Riders,Royal Challengers Bengaluru,wickets,6
+174,2010,2010-03-22,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Delhi Capitals,Delhi Capitals,field,129,8,164,6,Delhi Capitals,Rajasthan Royals,runs,35
+175,2010,2010-05-22,Mumbai,Wankhede Stadium,Mumbai Indians,Punjab Kings,Punjab Kings,bat,158,4,160,2,Mumbai Indians,Punjab Kings,runs,2
+176,2010,2010-05-02,Kolkata,Eden Gardens,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,bat,150,5,136,7,Kolkata Knight Riders,Mumbai Indians,wickets,7
+177,2010,2010-05-12,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,157,9,169,3,Sunrisers Hyderabad,Royal Challengers Bengaluru,runs,12
+178,2010,2010-04-18,Kolkata,Eden Gardens,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,field,164,2,160,4,Kolkata Knight Riders,Rajasthan Royals,wickets,9
+179,2010,2010-03-05,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Kolkata Knight Riders,Kolkata Knight Riders,bat,182,5,217,6,Kolkata Knight Riders,Royal Challengers Bengaluru,wickets,4
+180,2010,2010-05-18,Kolkata,Wankhede Stadium,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,142,7,155,7,Rajasthan Royals,Sunrisers Hyderabad,runs,13
+181,2011,2011-05-10,Mohali,Narendra Modi Stadium,Punjab Kings,Royal Challengers Bengaluru,Royal Challengers Bengaluru,bat,137,5,146,10,Royal Challengers Bengaluru,Punjab Kings,wickets,3
+182,2011,2011-05-20,Mumbai,Wankhede Stadium,Mumbai Indians,Delhi Capitals,Mumbai Indians,field,141,4,166,4,Mumbai Indians,Delhi Capitals,runs,25
+183,2011,2011-03-21,Mohali,"PCA Stadium, Mohali",Punjab Kings,Rajasthan Royals,Rajasthan Royals,field,173,2,158,2,Rajasthan Royals,Punjab Kings,runs,15
+184,2011,2011-04-21,Delhi,Arun Jaitley Stadium,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,field,152,8,176,2,Rajasthan Royals,Delhi Capitals,wickets,9
+185,2011,2011-04-14,Bengaluru,Wankhede Stadium,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,bat,164,3,176,2,Mumbai Indians,Chennai Super Kings,runs,12
+186,2011,2011-04-05,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Punjab Kings,Chennai Super Kings,field,171,4,128,7,Chennai Super Kings,Punjab Kings,wickets,6
+187,2011,2011-03-05,Kolkata,Eden Gardens,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,field,137,9,152,3,Kolkata Knight Riders,Mumbai Indians,wickets,8
+188,2011,2011-04-19,Kolkata,Eden Gardens,Kolkata Knight Riders,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,129,8,161,5,Royal Challengers Bengaluru,Kolkata Knight Riders,runs,32
+189,2011,2011-04-16,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,bat,131,9,177,10,Chennai Super Kings,Sunrisers Hyderabad,wickets,8
+190,2011,2011-03-10,Kolkata,Eden Gardens,Kolkata Knight Riders,Punjab Kings,Punjab Kings,field,163,5,133,5,Kolkata Knight Riders,Punjab Kings,wickets,1
+191,2011,2011-04-24,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,161,2,151,3,Rajasthan Royals,Sunrisers Hyderabad,wickets,3
+192,2011,2011-04-18,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,bat,147,8,187,2,Kolkata Knight Riders,Rajasthan Royals,runs,40
+193,2011,2011-03-04,Kolkata,Eden Gardens,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,176,10,189,6,Kolkata Knight Riders,Sunrisers Hyderabad,runs,13
+194,2011,2011-03-02,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Kolkata Knight Riders,Kolkata Knight Riders,field,110,4,98,5,Royal Challengers Bengaluru,Kolkata Knight Riders,wickets,9
+195,2011,2011-05-17,Kolkata,Eden Gardens,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,bat,161,10,168,9,Kolkata Knight Riders,Delhi Capitals,runs,7
+196,2011,2011-04-27,Delhi,Arun Jaitley Stadium,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,156,6,166,7,Delhi Capitals,Sunrisers Hyderabad,wickets,5
+197,2011,2011-04-21,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Chennai Super Kings,Chennai Super Kings,field,162,8,162,6,Chennai Super Kings,Royal Challengers Bengaluru,runs,35
+198,2011,2011-05-08,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Punjab Kings,Rajasthan Royals,field,150,9,154,4,Punjab Kings,Rajasthan Royals,wickets,3
+199,2011,2011-04-23,Mohali,"PCA Stadium, Mohali",Punjab Kings,Chennai Super Kings,Punjab Kings,bat,176,7,161,8,Punjab Kings,Chennai Super Kings,runs,15
+200,2011,2011-05-11,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,field,184,2,152,4,Punjab Kings,Sunrisers Hyderabad,runs,32
+201,2011,2011-04-22,Jaipur,Wankhede Stadium,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,field,159,9,188,10,Delhi Capitals,Sunrisers Hyderabad,wickets,9
+202,2011,2011-04-25,Mumbai,Wankhede Stadium,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,field,123,5,116,6,Mumbai Indians,Kolkata Knight Riders,wickets,4
+203,2011,2011-05-26,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,field,160,9,130,7,Sunrisers Hyderabad,Rajasthan Royals,wickets,6
+204,2011,2011-03-10,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,183,10,111,8,Chennai Super Kings,Sunrisers Hyderabad,wickets,6
+205,2011,2011-03-27,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,field,166,9,145,6,Sunrisers Hyderabad,Mumbai Indians,wickets,4
+206,2011,2011-05-17,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,132,5,112,5,Chennai Super Kings,Royal Challengers Bengaluru,runs,20
+207,2011,2011-05-25,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Royal Challengers Bengaluru,Rajasthan Royals,bat,176,7,162,9,Rajasthan Royals,Royal Challengers Bengaluru,runs,14
+208,2011,2011-04-11,Delhi,Arun Jaitley Stadium,Delhi Capitals,Royal Challengers Bengaluru,Delhi Capitals,field,165,9,169,9,Royal Challengers Bengaluru,Delhi Capitals,runs,4
+209,2011,2011-03-14,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,bat,140,3,142,5,Rajasthan Royals,Chennai Super Kings,runs,2
+210,2011,2011-03-10,Mumbai,M. Chinnaswamy Stadium,Sunrisers Hyderabad,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,166,4,149,6,Royal Challengers Bengaluru,Sunrisers Hyderabad,runs,17
+211,2011,2011-05-15,Mohali,"PCA Stadium, Mohali",Punjab Kings,Mumbai Indians,Punjab Kings,field,146,6,157,9,Mumbai Indians,Punjab Kings,wickets,3
+212,2011,2011-03-24,Mumbai,Wankhede Stadium,Mumbai Indians,Royal Challengers Bengaluru,Mumbai Indians,field,138,9,159,6,Mumbai Indians,Royal Challengers Bengaluru,runs,21
+213,2011,2011-05-11,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Mumbai Indians,Mumbai Indians,field,155,5,147,4,Mumbai Indians,Royal Challengers Bengaluru,wickets,7
+214,2011,2011-03-09,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Sunrisers Hyderabad,Royal Challengers Bengaluru,field,189,4,184,9,Royal Challengers Bengaluru,Sunrisers Hyderabad,wickets,4
+215,2011,2011-04-21,Delhi,Arun Jaitley Stadium,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,field,129,7,166,6,Kolkata Knight Riders,Delhi Capitals,runs,37
+216,2011,2011-04-22,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Punjab Kings,Royal Challengers Bengaluru,bat,125,9,121,6,Royal Challengers Bengaluru,Punjab Kings,runs,4
+217,2011,2011-03-05,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Delhi Capitals,Delhi Capitals,field,168,6,147,7,Royal Challengers Bengaluru,Delhi Capitals,runs,21
+218,2011,2011-05-27,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,field,167,7,175,8,Kolkata Knight Riders,Sunrisers Hyderabad,wickets,9
+219,2011,2011-05-12,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,field,169,3,169,10,Rajasthan Royals,Delhi Capitals,wickets,9
+220,2011,2011-05-18,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,bat,206,10,189,10,Chennai Super Kings,Mumbai Indians,runs,17
+221,2011,2011-05-19,Mohali,"PCA Stadium, Mohali",Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,169,9,162,3,Kolkata Knight Riders,Punjab Kings,runs,7
+222,2011,2011-05-02,Kolkata,Eden Gardens,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,field,143,9,157,4,Chennai Super Kings,Kolkata Knight Riders,wickets,8
+223,2011,2011-05-07,Mumbai,Wankhede Stadium,Mumbai Indians,Punjab Kings,Punjab Kings,field,220,8,171,6,Mumbai Indians,Punjab Kings,runs,49
+224,2011,2011-03-16,Mumbai,Wankhede Stadium,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,field,150,3,161,10,Mumbai Indians,Sunrisers Hyderabad,runs,11
+225,2011,2011-04-28,Delhi,Arun Jaitley Stadium,Delhi Capitals,Mumbai Indians,Mumbai Indians,field,183,4,108,8,Mumbai Indians,Delhi Capitals,wickets,7
+226,2011,2011-03-18,Jaipur,Sawai Mansingh Stadium,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,field,131,10,136,4,Kolkata Knight Riders,Chennai Super Kings,wickets,2
+227,2011,2011-04-15,Kolkata,Eden Gardens,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,field,154,5,131,2,Kolkata Knight Riders,Rajasthan Royals,runs,23
+228,2011,2011-03-09,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,field,159,5,154,5,Chennai Super Kings,Rajasthan Royals,wickets,6
+229,2011,2011-03-03,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,field,156,8,182,2,Rajasthan Royals,Mumbai Indians,runs,26
+230,2011,2011-04-15,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Rajasthan Royals,Royal Challengers Bengaluru,field,184,2,205,5,Royal Challengers Bengaluru,Rajasthan Royals,runs,21
+231,2011,2011-05-19,Delhi,Arun Jaitley Stadium,Delhi Capitals,Punjab Kings,Delhi Capitals,bat,142,2,171,4,Punjab Kings,Delhi Capitals,wickets,4
+232,2011,2011-04-10,Mohali,"PCA Stadium, Mohali",Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,159,4,135,10,Punjab Kings,Sunrisers Hyderabad,runs,24
+233,2011,2011-04-21,Mohali,"PCA Stadium, Mohali",Punjab Kings,Delhi Capitals,Punjab Kings,bat,165,8,163,10,Punjab Kings,Delhi Capitals,wickets,1
+234,2011,2011-03-25,Mumbai,Wankhede Stadium,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,165,8,159,4,Mumbai Indians,Rajasthan Royals,wickets,7
+235,2011,2011-05-14,Delhi,Arun Jaitley Stadium,Delhi Capitals,Chennai Super Kings,Delhi Capitals,bat,162,6,163,4,Chennai Super Kings,Delhi Capitals,wickets,1
+236,2011,2011-04-28,Mohali,"PCA Stadium, Mohali",Chennai Super Kings,Delhi Capitals,Chennai Super Kings,bat,164,6,148,5,Chennai Super Kings,Delhi Capitals,wickets,2
+237,2011,2011-03-26,Delhi,Arun Jaitley Stadium,Delhi Capitals,Chennai Super Kings,Delhi Capitals,field,101,8,195,2,Delhi Capitals,Chennai Super Kings,runs,94
+238,2011,2011-03-07,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,field,114,7,192,6,Kolkata Knight Riders,Rajasthan Royals,runs,78
+239,2011,2011-05-11,Hyderabad,Holkar Cricket Stadium,Delhi Capitals,Rajasthan Royals,Delhi Capitals,bat,171,5,154,8,Rajasthan Royals,Delhi Capitals,runs,17
+240,2011,2011-05-16,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,134,7,113,6,Chennai Super Kings,Kolkata Knight Riders,wickets,6
+241,2012,2012-03-18,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,field,157,9,154,9,Chennai Super Kings,Rajasthan Royals,runs,3
+242,2012,2012-05-27,Kolkata,Eden Gardens,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,bat,180,6,169,10,Kolkata Knight Riders,Mumbai Indians,wickets,1
+243,2012,2012-05-05,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Rajasthan Royals,Rajasthan Royals,field,201,4,137,3,Rajasthan Royals,Royal Challengers Bengaluru,runs,64
+244,2012,2012-04-13,Mumbai,Wankhede Stadium,Mumbai Indians,Royal Challengers Bengaluru,Royal Challengers Bengaluru,bat,153,6,178,8,Royal Challengers Bengaluru,Mumbai Indians,runs,25
+245,2012,2012-05-28,Delhi,Arun Jaitley Stadium,Delhi Capitals,Chennai Super Kings,Delhi Capitals,bat,128,5,198,6,Chennai Super Kings,Delhi Capitals,runs,70
+246,2012,2012-05-01,Mohali,"PCA Stadium, Mohali",Punjab Kings,Rajasthan Royals,Punjab Kings,field,183,8,153,8,Punjab Kings,Rajasthan Royals,wickets,1
+247,2012,2012-05-02,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,bat,193,8,121,7,Sunrisers Hyderabad,Rajasthan Royals,runs,72
+248,2012,2012-03-28,Kolkata,Eden Gardens,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,198,3,136,6,Kolkata Knight Riders,Sunrisers Hyderabad,runs,62
+249,2012,2012-05-08,Mumbai,Wankhede Stadium,Mumbai Indians,Chennai Super Kings,Mumbai Indians,field,101,8,126,3,Chennai Super Kings,Mumbai Indians,wickets,3
+250,2012,2012-05-24,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,field,153,7,135,8,Sunrisers Hyderabad,Punjab Kings,runs,18
+251,2012,2012-04-20,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,186,8,159,5,Sunrisers Hyderabad,Rajasthan Royals,runs,27
+252,2012,2012-04-08,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Kolkata Knight Riders,Kolkata Knight Riders,field,157,7,158,2,Kolkata Knight Riders,Royal Challengers Bengaluru,wickets,8
+253,2012,2012-05-03,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Delhi Capitals,Delhi Capitals,bat,174,8,212,3,Rajasthan Royals,Delhi Capitals,wickets,4
+254,2012,2012-03-03,Mohali,"PCA Stadium, Mohali",Punjab Kings,Royal Challengers Bengaluru,Punjab Kings,bat,168,4,155,8,Royal Challengers Bengaluru,Punjab Kings,wickets,6
+255,2012,2012-03-06,Delhi,Arun Jaitley Stadium,Delhi Capitals,Punjab Kings,Punjab Kings,field,136,6,111,3,Delhi Capitals,Punjab Kings,runs,25
+256,2012,2012-05-20,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,bat,138,3,169,7,Sunrisers Hyderabad,Chennai Super Kings,runs,31
+257,2012,2012-05-18,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Mumbai Indians,Mumbai Indians,bat,175,8,209,8,Rajasthan Royals,Mumbai Indians,runs,34
+258,2012,2012-03-06,Kolkata,Narendra Modi Stadium,Royal Challengers Bengaluru,Mumbai Indians,Mumbai Indians,field,170,6,161,6,Royal Challengers Bengaluru,Mumbai Indians,wickets,3
+259,2012,2012-05-21,Mohali,"PCA Stadium, Mohali",Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,142,3,171,7,Kolkata Knight Riders,Punjab Kings,wickets,4
+260,2012,2012-04-11,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,field,131,4,124,6,Chennai Super Kings,Sunrisers Hyderabad,runs,7
+261,2012,2012-05-20,Kolkata,Eden Gardens,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,field,157,7,164,9,Delhi Capitals,Kolkata Knight Riders,wickets,7
+262,2012,2012-04-11,Mumbai,Wankhede Stadium,Mumbai Indians,Punjab Kings,Punjab Kings,field,151,5,129,9,Mumbai Indians,Punjab Kings,wickets,3
+263,2012,2012-04-12,Mumbai,Wankhede Stadium,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,bat,140,5,194,7,Rajasthan Royals,Mumbai Indians,wickets,5
+264,2012,2012-05-15,Kolkata,Eden Gardens,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,bat,144,4,126,10,Kolkata Knight Riders,Rajasthan Royals,runs,18
+265,2012,2012-05-10,Hyderabad,Narendra Modi Stadium,Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,167,3,163,8,Sunrisers Hyderabad,Punjab Kings,wickets,3
+266,2012,2012-05-13,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Chennai Super Kings,Royal Challengers Bengaluru,bat,152,8,162,3,Chennai Super Kings,Royal Challengers Bengaluru,wickets,8
+267,2012,2012-03-25,Kolkata,Eden Gardens,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,field,127,7,181,10,Chennai Super Kings,Kolkata Knight Riders,runs,54
+268,2012,2012-03-01,Delhi,Arun Jaitley Stadium,Delhi Capitals,Mumbai Indians,Mumbai Indians,field,164,2,144,8,Delhi Capitals,Mumbai Indians,wickets,7
+269,2012,2012-04-12,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Royal Challengers Bengaluru,Sunrisers Hyderabad,field,151,10,130,10,Sunrisers Hyderabad,Royal Challengers Bengaluru,runs,21
+270,2012,2012-04-14,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Punjab Kings,Royal Challengers Bengaluru,field,181,2,178,9,Royal Challengers Bengaluru,Punjab Kings,runs,3
+271,2012,2012-05-16,Chennai,Holkar Cricket Stadium,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,bat,126,7,185,9,Kolkata Knight Riders,Rajasthan Royals,runs,59
+272,2012,2012-04-02,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Sunrisers Hyderabad,Royal Challengers Bengaluru,bat,163,9,140,7,Royal Challengers Bengaluru,Sunrisers Hyderabad,runs,23
+273,2012,2012-05-08,Mohali,"PCA Stadium, Mohali",Punjab Kings,Chennai Super Kings,Punjab Kings,bat,188,7,162,3,Punjab Kings,Chennai Super Kings,runs,26
+274,2012,2012-04-21,Mumbai,Wankhede Stadium,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,field,183,8,177,9,Mumbai Indians,Sunrisers Hyderabad,runs,6
+275,2012,2012-03-23,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,155,5,173,9,Royal Challengers Bengaluru,Rajasthan Royals,wickets,7
+276,2012,2012-04-11,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Delhi Capitals,Delhi Capitals,field,174,3,164,3,Chennai Super Kings,Delhi Capitals,runs,10
+277,2012,2012-05-13,Mohali,"PCA Stadium, Mohali",Punjab Kings,Delhi Capitals,Punjab Kings,bat,183,9,162,10,Punjab Kings,Delhi Capitals,wickets,7
+278,2012,2012-05-05,Delhi,Arun Jaitley Stadium,Delhi Capitals,Royal Challengers Bengaluru,Royal Challengers Bengaluru,bat,183,9,141,4,Delhi Capitals,Royal Challengers Bengaluru,wickets,2
+279,2012,2012-05-13,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,field,158,4,189,7,Sunrisers Hyderabad,Kolkata Knight Riders,runs,31
+280,2012,2012-05-21,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Royal Challengers Bengaluru,Chennai Super Kings,field,148,8,185,4,Chennai Super Kings,Royal Challengers Bengaluru,wickets,9
+281,2012,2012-04-01,Kolkata,M. Chinnaswamy Stadium,Chennai Super Kings,Mumbai Indians,Mumbai Indians,bat,171,4,134,7,Chennai Super Kings,Mumbai Indians,wickets,1
+282,2012,2012-05-16,Mohali,"PCA Stadium, Mohali",Punjab Kings,Mumbai Indians,Punjab Kings,bat,169,10,149,10,Mumbai Indians,Punjab Kings,wickets,7
+283,2012,2012-04-02,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,bat,162,3,159,2,Chennai Super Kings,Kolkata Knight Riders,runs,3
+284,2012,2012-05-04,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Delhi Capitals,Delhi Capitals,bat,164,9,196,9,Royal Challengers Bengaluru,Delhi Capitals,runs,32
+285,2012,2012-04-04,Mumbai,Wankhede Stadium,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,bat,166,2,184,9,Mumbai Indians,Kolkata Knight Riders,runs,18
+286,2012,2012-03-15,Kolkata,Eden Gardens,Kolkata Knight Riders,Royal Challengers Bengaluru,Kolkata Knight Riders,field,183,2,166,9,Kolkata Knight Riders,Royal Challengers Bengaluru,wickets,6
+287,2012,2012-05-05,Bengaluru,Holkar Cricket Stadium,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,field,144,7,191,8,Delhi Capitals,Sunrisers Hyderabad,runs,47
+288,2012,2012-03-11,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,field,152,7,215,10,Chennai Super Kings,Rajasthan Royals,wickets,9
+289,2012,2012-04-02,Delhi,BRSABV Ekana Stadium,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,field,127,10,121,3,Mumbai Indians,Sunrisers Hyderabad,runs,6
+290,2012,2012-03-19,Kolkata,Rajiv Gandhi Intl. Stadium,Chennai Super Kings,Punjab Kings,Chennai Super Kings,field,153,7,155,5,Chennai Super Kings,Punjab Kings,wickets,8
+291,2012,2012-05-09,Delhi,Arun Jaitley Stadium,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,142,3,136,3,Delhi Capitals,Sunrisers Hyderabad,wickets,9
+292,2012,2012-05-03,Kolkata,Eden Gardens,Kolkata Knight Riders,Punjab Kings,Punjab Kings,bat,165,9,164,7,Kolkata Knight Riders,Punjab Kings,runs,1
+293,2012,2012-04-27,Delhi,Arun Jaitley Stadium,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,field,141,7,175,3,Rajasthan Royals,Delhi Capitals,wickets,4
+294,2012,2012-05-28,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Punjab Kings,Punjab Kings,field,186,6,155,7,Rajasthan Royals,Punjab Kings,runs,31
+295,2012,2012-05-26,Mumbai,Wankhede Stadium,Mumbai Indians,Delhi Capitals,Delhi Capitals,field,215,2,145,2,Delhi Capitals,Mumbai Indians,runs,70
+296,2012,2012-04-07,Delhi,Arun Jaitley Stadium,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,bat,168,4,140,9,Delhi Capitals,Kolkata Knight Riders,wickets,1
+297,2012,2012-03-12,Delhi,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Mumbai Indians,Royal Challengers Bengaluru,field,101,6,130,3,Mumbai Indians,Royal Challengers Bengaluru,wickets,5
+298,2012,2012-05-04,Mohali,"PCA Stadium, Mohali",Punjab Kings,Chennai Super Kings,Punjab Kings,bat,151,6,147,5,Punjab Kings,Chennai Super Kings,wickets,2
+299,2012,2012-03-23,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Punjab Kings,Punjab Kings,field,154,5,135,10,Royal Challengers Bengaluru,Punjab Kings,wickets,1
+300,2012,2012-03-13,Mumbai,Wankhede Stadium,Mumbai Indians,Chennai Super Kings,Mumbai Indians,field,147,8,196,4,Chennai Super Kings,Mumbai Indians,wickets,2
+301,2013,2013-04-11,Mohali,"PCA Stadium, Mohali",Punjab Kings,Rajasthan Royals,Punjab Kings,bat,157,3,172,10,Rajasthan Royals,Punjab Kings,runs,15
+302,2013,2013-03-19,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,bat,167,4,171,9,Chennai Super Kings,Kolkata Knight Riders,runs,4
+303,2013,2013-04-14,Kolkata,Eden Gardens,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,field,146,2,116,8,Kolkata Knight Riders,Chennai Super Kings,wickets,9
+304,2013,2013-04-03,Delhi,Arun Jaitley Stadium,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,field,116,4,134,6,Kolkata Knight Riders,Delhi Capitals,runs,18
+305,2013,2013-04-23,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,field,141,10,146,7,Rajasthan Royals,Sunrisers Hyderabad,wickets,2
+306,2013,2013-04-22,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Chennai Super Kings,Royal Challengers Bengaluru,bat,153,8,150,3,Royal Challengers Bengaluru,Chennai Super Kings,wickets,1
+307,2013,2013-04-12,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,field,140,4,95,2,Chennai Super Kings,Mumbai Indians,runs,45
+308,2013,2013-04-26,Delhi,Arun Jaitley Stadium,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,154,6,149,3,Delhi Capitals,Sunrisers Hyderabad,runs,5
+309,2013,2013-04-02,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Punjab Kings,Royal Challengers Bengaluru,field,170,3,128,9,Royal Challengers Bengaluru,Punjab Kings,wickets,9
+310,2013,2013-03-24,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,field,184,6,177,3,Sunrisers Hyderabad,Delhi Capitals,runs,7
+311,2013,2013-04-05,Mohali,"PCA Stadium, Mohali",Punjab Kings,Chennai Super Kings,Punjab Kings,field,172,5,173,2,Chennai Super Kings,Punjab Kings,wickets,6
+312,2013,2013-04-24,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,field,185,8,188,5,Sunrisers Hyderabad,Kolkata Knight Riders,wickets,4
+313,2013,2013-03-08,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Rajasthan Royals,Royal Challengers Bengaluru,field,170,3,150,10,Royal Challengers Bengaluru,Rajasthan Royals,runs,20
+314,2013,2013-03-18,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Royal Challengers Bengaluru,Chennai Super Kings,field,158,9,161,6,Royal Challengers Bengaluru,Chennai Super Kings,wickets,6
+315,2013,2013-05-16,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,bat,170,6,149,5,Sunrisers Hyderabad,Chennai Super Kings,wickets,6
+316,2013,2013-05-12,Bengaluru,Arun Jaitley Stadium,Punjab Kings,Kolkata Knight Riders,Punjab Kings,field,188,8,165,2,Punjab Kings,Kolkata Knight Riders,runs,23
+317,2013,2013-03-17,Mohali,"PCA Stadium, Mohali",Punjab Kings,Delhi Capitals,Punjab Kings,bat,182,2,127,8,Delhi Capitals,Punjab Kings,wickets,2
+318,2013,2013-03-28,Hyderabad,Sawai Mansingh Stadium,Delhi Capitals,Mumbai Indians,Delhi Capitals,field,130,6,135,3,Mumbai Indians,Delhi Capitals,runs,5
+319,2013,2013-05-27,Kolkata,Eden Gardens,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,field,197,3,164,3,Kolkata Knight Riders,Rajasthan Royals,runs,33
+320,2013,2013-04-23,Delhi,Arun Jaitley Stadium,Delhi Capitals,Royal Challengers Bengaluru,Delhi Capitals,bat,170,5,165,6,Delhi Capitals,Royal Challengers Bengaluru,wickets,6
+321,2013,2013-03-05,Kolkata,Eden Gardens,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,field,191,6,128,5,Kolkata Knight Riders,Sunrisers Hyderabad,runs,63
+322,2013,2013-04-04,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,field,164,4,155,9,Rajasthan Royals,Mumbai Indians,wickets,6
+323,2013,2013-03-26,Mumbai,Wankhede Stadium,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,bat,157,6,142,3,Mumbai Indians,Sunrisers Hyderabad,runs,15
+324,2013,2013-05-08,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,field,126,7,191,4,Chennai Super Kings,Delhi Capitals,runs,65
+325,2013,2013-05-24,Mumbai,Sawai Mansingh Stadium,Kolkata Knight Riders,Punjab Kings,Punjab Kings,bat,148,4,173,2,Kolkata Knight Riders,Punjab Kings,wickets,8
+326,2013,2013-03-27,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,bat,199,4,158,3,Rajasthan Royals,Sunrisers Hyderabad,runs,41
+327,2013,2013-05-19,Delhi,Arun Jaitley Stadium,Delhi Capitals,Punjab Kings,Delhi Capitals,field,151,8,127,7,Delhi Capitals,Punjab Kings,runs,24
+328,2013,2013-03-28,Kolkata,Eden Gardens,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,field,111,3,133,5,Kolkata Knight Riders,Mumbai Indians,wickets,3
+329,2013,2013-05-14,Mumbai,Wankhede Stadium,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,bat,181,9,179,2,Mumbai Indians,Kolkata Knight Riders,runs,2
+330,2013,2013-04-07,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,bat,147,8,170,8,Sunrisers Hyderabad,Punjab Kings,runs,23
+331,2013,2013-04-18,Delhi,BRSABV Ekana Stadium,Royal Challengers Bengaluru,Kolkata Knight Riders,Kolkata Knight Riders,field,160,2,134,5,Kolkata Knight Riders,Royal Challengers Bengaluru,wickets,8
+332,2013,2013-05-26,Mohali,"PCA Stadium, Mohali",Punjab Kings,Royal Challengers Bengaluru,Punjab Kings,field,136,4,205,8,Royal Challengers Bengaluru,Punjab Kings,runs,69
+333,2013,2013-05-17,Kolkata,Eden Gardens,Kolkata Knight Riders,Royal Challengers Bengaluru,Kolkata Knight Riders,field,155,7,184,9,Royal Challengers Bengaluru,Kolkata Knight Riders,wickets,6
+334,2013,2013-04-02,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,191,7,137,5,Royal Challengers Bengaluru,Sunrisers Hyderabad,runs,54
+335,2013,2013-03-22,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,field,176,5,159,4,Mumbai Indians,Sunrisers Hyderabad,runs,17
+336,2013,2013-03-08,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,bat,172,5,170,8,Chennai Super Kings,Rajasthan Royals,wickets,3
+337,2013,2013-05-07,Kolkata,Eden Gardens,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,field,175,2,173,7,Delhi Capitals,Kolkata Knight Riders,runs,2
+338,2013,2013-03-08,Mumbai,Wankhede Stadium,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,169,9,163,2,Mumbai Indians,Rajasthan Royals,runs,6
+339,2013,2013-03-11,Mumbai,Wankhede Stadium,Mumbai Indians,Chennai Super Kings,Mumbai Indians,field,158,2,142,7,Mumbai Indians,Chennai Super Kings,runs,16
+340,2013,2013-05-28,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Delhi Capitals,Delhi Capitals,bat,199,4,150,4,Royal Challengers Bengaluru,Delhi Capitals,runs,49
+341,2013,2013-04-05,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,bat,148,8,126,3,Rajasthan Royals,Kolkata Knight Riders,wickets,5
+342,2013,2013-05-19,Jaipur,Brabourne Stadium,Mumbai Indians,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,183,4,145,10,Royal Challengers Bengaluru,Mumbai Indians,wickets,4
+343,2013,2013-05-01,Mohali,"PCA Stadium, Mohali",Punjab Kings,Mumbai Indians,Mumbai Indians,bat,135,6,158,4,Mumbai Indians,Punjab Kings,runs,23
+344,2013,2013-04-05,Jaipur,Eden Gardens,Sunrisers Hyderabad,Royal Challengers Bengaluru,Sunrisers Hyderabad,bat,155,7,106,5,Sunrisers Hyderabad,Royal Challengers Bengaluru,runs,49
+345,2013,2013-05-22,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Royal Challengers Bengaluru,Rajasthan Royals,field,135,7,187,4,Rajasthan Royals,Royal Challengers Bengaluru,runs,52
+346,2013,2013-04-09,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Delhi Capitals,Delhi Capitals,field,143,5,134,5,Rajasthan Royals,Delhi Capitals,runs,9
+347,2013,2013-04-16,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,bat,217,9,159,8,Chennai Super Kings,Sunrisers Hyderabad,runs,58
+348,2013,2013-03-10,Jaipur,Dr. DY Patil Sports Academy,Mumbai Indians,Punjab Kings,Mumbai Indians,field,160,5,160,4,Mumbai Indians,Punjab Kings,wickets,2
+349,2013,2013-05-03,Delhi,Arun Jaitley Stadium,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,bat,142,7,145,4,Chennai Super Kings,Delhi Capitals,wickets,3
+350,2013,2013-05-14,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,field,153,9,142,2,Rajasthan Royals,Chennai Super Kings,wickets,3
+351,2013,2013-04-08,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Punjab Kings,Chennai Super Kings,field,173,5,186,8,Chennai Super Kings,Punjab Kings,wickets,5
+352,2013,2013-04-01,Mohali,"PCA Stadium, Mohali",Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,180,9,195,4,Sunrisers Hyderabad,Punjab Kings,runs,15
+353,2013,2013-03-07,Mumbai,Wankhede Stadium,Mumbai Indians,Delhi Capitals,Delhi Capitals,bat,167,9,204,5,Mumbai Indians,Delhi Capitals,runs,37
+354,2013,2013-04-16,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Punjab Kings,Punjab Kings,field,184,9,173,3,Punjab Kings,Rajasthan Royals,wickets,7
+355,2013,2013-04-02,Chennai,BRSABV Ekana Stadium,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,bat,180,8,167,7,Delhi Capitals,Rajasthan Royals,runs,13
+356,2013,2013-05-22,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Mumbai Indians,Mumbai Indians,field,210,6,144,2,Royal Challengers Bengaluru,Mumbai Indians,runs,66
+357,2013,2013-04-27,Delhi,Arun Jaitley Stadium,Delhi Capitals,Punjab Kings,Punjab Kings,field,156,8,164,5,Punjab Kings,Delhi Capitals,runs,8
+358,2013,2013-04-28,Mumbai,Wankhede Stadium,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,bat,149,5,150,9,Chennai Super Kings,Mumbai Indians,wickets,2
+359,2013,2013-03-26,Delhi,Arun Jaitley Stadium,Delhi Capitals,Mumbai Indians,Delhi Capitals,field,148,9,142,4,Delhi Capitals,Mumbai Indians,runs,6
+360,2013,2013-05-09,Mohali,"PCA Stadium, Mohali",Punjab Kings,Chennai Super Kings,Punjab Kings,field,142,8,164,5,Chennai Super Kings,Punjab Kings,runs,22
+361,2014,2014-03-10,Kolkata,Eden Gardens,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,field,185,9,179,3,Mumbai Indians,Kolkata Knight Riders,runs,6
+362,2014,2014-04-24,Mohali,Wankhede Stadium,Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,138,3,127,5,Sunrisers Hyderabad,Punjab Kings,wickets,4
+363,2014,2014-04-23,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Rajasthan Royals,Rajasthan Royals,field,130,10,204,4,Rajasthan Royals,Royal Challengers Bengaluru,runs,74
+364,2014,2014-03-27,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,field,159,10,188,2,Chennai Super Kings,Rajasthan Royals,runs,29
+365,2014,2014-04-12,Kolkata,Eden Gardens,Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders,field,147,9,129,2,Kolkata Knight Riders,Delhi Capitals,wickets,4
+366,2014,2014-04-16,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,197,3,190,2,Chennai Super Kings,Royal Challengers Bengaluru,runs,7
+367,2014,2014-03-27,Kolkata,Eden Gardens,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,field,144,9,173,10,Punjab Kings,Kolkata Knight Riders,wickets,6
+368,2014,2014-03-21,Chennai,Brabourne Stadium,Royal Challengers Bengaluru,Delhi Capitals,Delhi Capitals,field,152,2,145,4,Royal Challengers Bengaluru,Delhi Capitals,runs,7
+369,2014,2014-05-01,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Sunrisers Hyderabad,Royal Challengers Bengaluru,field,153,8,172,10,Royal Challengers Bengaluru,Sunrisers Hyderabad,runs,19
+370,2014,2014-05-23,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,field,151,2,176,5,Chennai Super Kings,Kolkata Knight Riders,wickets,5
+371,2014,2014-04-10,Mumbai,Wankhede Stadium,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,115,7,87,9,Mumbai Indians,Rajasthan Royals,wickets,4
+372,2014,2014-05-20,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,field,157,2,135,10,Chennai Super Kings,Rajasthan Royals,wickets,9
+373,2014,2014-05-11,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,182,9,132,3,Royal Challengers Bengaluru,Sunrisers Hyderabad,wickets,5
+374,2014,2014-05-05,Delhi,BRSABV Ekana Stadium,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,bat,154,5,129,2,Mumbai Indians,Kolkata Knight Riders,wickets,6
+375,2014,2014-05-02,Mohali,"PCA Stadium, Mohali",Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,130,6,154,8,Kolkata Knight Riders,Punjab Kings,wickets,7
+376,2014,2014-05-10,Mohali,"PCA Stadium, Mohali",Punjab Kings,Rajasthan Royals,Punjab Kings,bat,166,5,131,10,Punjab Kings,Rajasthan Royals,wickets,6
+377,2014,2014-05-11,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,bat,159,4,143,6,Sunrisers Hyderabad,Punjab Kings,runs,16
+378,2014,2014-04-19,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,bat,198,6,178,8,Chennai Super Kings,Mumbai Indians,wickets,6
+379,2014,2014-05-04,Mohali,"PCA Stadium, Mohali",Punjab Kings,Chennai Super Kings,Punjab Kings,bat,183,3,186,9,Chennai Super Kings,Punjab Kings,runs,3
+380,2014,2014-04-14,Delhi,Sawai Mansingh Stadium,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,field,173,4,169,4,Delhi Capitals,Chennai Super Kings,runs,4
+381,2014,2014-05-06,Kolkata,Wankhede Stadium,Chennai Super Kings,Delhi Capitals,Delhi Capitals,field,158,4,168,3,Delhi Capitals,Chennai Super Kings,wickets,6
+382,2014,2014-05-25,Kolkata,Eden Gardens,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,bat,163,6,159,5,Kolkata Knight Riders,Chennai Super Kings,runs,4
+383,2014,2014-04-13,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,field,137,8,162,8,Rajasthan Royals,Sunrisers Hyderabad,wickets,7
+384,2014,2014-03-22,Mumbai,Wankhede Stadium,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,field,116,2,166,7,Mumbai Indians,Sunrisers Hyderabad,runs,50
+385,2014,2014-03-13,Mumbai,Wankhede Stadium,Mumbai Indians,Punjab Kings,Mumbai Indians,bat,168,7,139,6,Mumbai Indians,Punjab Kings,runs,29
+386,2014,2014-05-17,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,field,186,2,96,6,Mumbai Indians,Sunrisers Hyderabad,wickets,8
+387,2014,2014-03-06,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Mumbai Indians,Mumbai Indians,field,145,4,168,7,Mumbai Indians,Rajasthan Royals,wickets,6
+388,2014,2014-05-17,Jaipur,Arun Jaitley Stadium,Punjab Kings,Delhi Capitals,Punjab Kings,bat,189,4,137,5,Punjab Kings,Delhi Capitals,runs,52
+389,2014,2014-05-02,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Kolkata Knight Riders,Kolkata Knight Riders,bat,145,2,171,8,Kolkata Knight Riders,Royal Challengers Bengaluru,wickets,9
+390,2014,2014-04-15,Kolkata,Eden Gardens,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,field,164,2,160,2,Kolkata Knight Riders,Sunrisers Hyderabad,runs,4
+391,2014,2014-05-04,Delhi,Arun Jaitley Stadium,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,164,5,159,2,Delhi Capitals,Sunrisers Hyderabad,wickets,7
+392,2014,2014-05-24,Kolkata,Eden Gardens,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,field,169,4,146,8,Kolkata Knight Riders,Rajasthan Royals,runs,23
+393,2014,2014-04-27,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Royal Challengers Bengaluru,Royal Challengers Bengaluru,bat,169,3,169,9,Rajasthan Royals,Royal Challengers Bengaluru,runs,17
+394,2014,2014-03-18,Mumbai,Wankhede Stadium,Mumbai Indians,Delhi Capitals,Mumbai Indians,field,134,8,179,6,Mumbai Indians,Delhi Capitals,runs,45
+395,2014,2014-03-22,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,field,132,7,148,5,Delhi Capitals,Rajasthan Royals,runs,16
+396,2014,2014-05-03,Mohali,"PCA Stadium, Mohali",Punjab Kings,Mumbai Indians,Punjab Kings,field,141,9,163,4,Mumbai Indians,Punjab Kings,runs,22
+397,2014,2014-04-02,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Punjab Kings,Royal Challengers Bengaluru,field,151,5,172,9,Punjab Kings,Royal Challengers Bengaluru,wickets,5
+398,2014,2014-05-04,Delhi,Arun Jaitley Stadium,Delhi Capitals,Mumbai Indians,Delhi Capitals,field,131,6,159,7,Mumbai Indians,Delhi Capitals,wickets,7
+399,2014,2014-04-20,Kolkata,Eden Gardens,Kolkata Knight Riders,Royal Challengers Bengaluru,Kolkata Knight Riders,bat,188,4,172,4,Kolkata Knight Riders,Royal Challengers Bengaluru,wickets,6
+400,2014,2014-04-13,Delhi,Arun Jaitley Stadium,Delhi Capitals,Punjab Kings,Delhi Capitals,field,190,7,158,4,Delhi Capitals,Punjab Kings,runs,32
+401,2014,2014-05-24,Jaipur,BRSABV Ekana Stadium,Delhi Capitals,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,167,4,137,3,Royal Challengers Bengaluru,Delhi Capitals,runs,30
+402,2014,2014-05-13,Mohali,"PCA Stadium, Mohali",Punjab Kings,Royal Challengers Bengaluru,Punjab Kings,bat,140,9,128,9,Punjab Kings,Royal Challengers Bengaluru,runs,12
+403,2014,2014-04-15,Mumbai,Wankhede Stadium,Mumbai Indians,Chennai Super Kings,Mumbai Indians,field,116,4,145,9,Chennai Super Kings,Mumbai Indians,wickets,2
+404,2014,2014-05-28,Delhi,Arun Jaitley Stadium,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,field,150,2,130,10,Kolkata Knight Riders,Delhi Capitals,runs,20
+405,2014,2014-03-27,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,bat,168,5,144,9,Rajasthan Royals,Kolkata Knight Riders,wickets,7
+406,2014,2014-03-03,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Chennai Super Kings,Royal Challengers Bengaluru,field,209,4,149,10,Royal Challengers Bengaluru,Chennai Super Kings,wickets,8
+407,2014,2014-05-21,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,166,2,157,10,Sunrisers Hyderabad,Rajasthan Royals,runs,9
+408,2014,2014-04-15,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,field,123,9,134,9,Sunrisers Hyderabad,Delhi Capitals,runs,11
+409,2014,2014-03-18,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,field,216,2,175,3,Chennai Super Kings,Sunrisers Hyderabad,wickets,7
+410,2014,2014-05-22,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,field,158,6,178,10,Kolkata Knight Riders,Sunrisers Hyderabad,runs,20
+411,2014,2014-05-20,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,159,5,157,9,Chennai Super Kings,Sunrisers Hyderabad,wickets,9
+412,2014,2014-03-11,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Mumbai Indians,Mumbai Indians,field,148,3,153,3,Mumbai Indians,Royal Challengers Bengaluru,runs,5
+413,2014,2014-03-16,Mumbai,Wankhede Stadium,Mumbai Indians,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,145,7,138,3,Mumbai Indians,Royal Challengers Bengaluru,runs,7
+414,2014,2014-04-07,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Punjab Kings,Punjab Kings,bat,190,5,168,5,Rajasthan Royals,Punjab Kings,runs,22
+415,2014,2014-05-27,Delhi,Arun Jaitley Stadium,Delhi Capitals,Rajasthan Royals,Delhi Capitals,bat,198,3,177,8,Rajasthan Royals,Delhi Capitals,runs,21
+416,2014,2014-04-01,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Punjab Kings,Chennai Super Kings,bat,143,9,128,10,Chennai Super Kings,Punjab Kings,runs,15
+417,2014,2014-05-19,Delhi,Arun Jaitley Stadium,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,bat,143,8,172,9,Kolkata Knight Riders,Delhi Capitals,runs,29
+418,2014,2014-05-23,Mumbai,Wankhede Stadium,Mumbai Indians,Rajasthan Royals,Mumbai Indians,field,167,7,151,10,Mumbai Indians,Rajasthan Royals,wickets,7
+419,2014,2014-03-14,Delhi,Arun Jaitley Stadium,Delhi Capitals,Mumbai Indians,Mumbai Indians,field,195,7,158,6,Mumbai Indians,Delhi Capitals,wickets,3
+420,2014,2014-03-07,Kolkata,Eden Gardens,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,field,167,10,150,7,Rajasthan Royals,Kolkata Knight Riders,runs,17
+421,2015,2015-05-23,Mohali,Rajiv Gandhi Intl. Stadium,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,field,176,6,158,5,Mumbai Indians,Kolkata Knight Riders,wickets,4
+422,2015,2015-03-22,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,bat,131,5,149,5,Mumbai Indians,Sunrisers Hyderabad,wickets,8
+423,2015,2015-04-09,Delhi,Arun Jaitley Stadium,Delhi Capitals,Rajasthan Royals,Delhi Capitals,field,141,3,205,8,Rajasthan Royals,Delhi Capitals,runs,64
+424,2015,2015-05-05,Kolkata,Eden Gardens,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,bat,146,6,118,2,Kolkata Knight Riders,Chennai Super Kings,wickets,8
+425,2015,2015-05-11,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Chennai Super Kings,Chennai Super Kings,field,176,6,143,9,Chennai Super Kings,Royal Challengers Bengaluru,wickets,2
+426,2015,2015-05-13,Mohali,"PCA Stadium, Mohali",Punjab Kings,Rajasthan Royals,Punjab Kings,field,157,10,160,4,Punjab Kings,Rajasthan Royals,wickets,9
+427,2015,2015-03-25,Mumbai,Wankhede Stadium,Mumbai Indians,Rajasthan Royals,Mumbai Indians,bat,191,7,169,7,Mumbai Indians,Rajasthan Royals,wickets,5
+428,2015,2015-03-21,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,152,2,129,3,Kolkata Knight Riders,Chennai Super Kings,wickets,8
+429,2015,2015-04-09,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Punjab Kings,Royal Challengers Bengaluru,field,159,7,171,8,Punjab Kings,Royal Challengers Bengaluru,runs,12
+430,2015,2015-03-10,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Delhi Capitals,Delhi Capitals,bat,196,10,147,7,Rajasthan Royals,Delhi Capitals,wickets,8
+431,2015,2015-05-03,Mohali,Narendra Modi Stadium,Royal Challengers Bengaluru,Sunrisers Hyderabad,Royal Challengers Bengaluru,field,184,4,186,10,Sunrisers Hyderabad,Royal Challengers Bengaluru,runs,2
+432,2015,2015-05-22,Kolkata,Eden Gardens,Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders,field,163,3,177,5,Delhi Capitals,Kolkata Knight Riders,wickets,2
+433,2015,2015-03-26,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,bat,138,3,140,3,Kolkata Knight Riders,Rajasthan Royals,runs,2
+434,2015,2015-04-21,Delhi,Arun Jaitley Stadium,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,field,143,5,165,6,Sunrisers Hyderabad,Delhi Capitals,wickets,7
+435,2015,2015-05-24,Delhi,Arun Jaitley Stadium,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,bat,175,3,151,10,Delhi Capitals,Kolkata Knight Riders,runs,24
+436,2015,2015-04-26,Delhi,Arun Jaitley Stadium,Delhi Capitals,Chennai Super Kings,Delhi Capitals,field,169,7,172,10,Chennai Super Kings,Delhi Capitals,runs,3
+437,2015,2015-04-06,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,field,132,9,139,8,Chennai Super Kings,Rajasthan Royals,wickets,1
+438,2015,2015-04-22,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,field,169,10,201,6,Sunrisers Hyderabad,Rajasthan Royals,runs,32
+439,2015,2015-03-01,Mohali,Arun Jaitley Stadium,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,field,145,10,167,4,Chennai Super Kings,Sunrisers Hyderabad,runs,22
+440,2015,2015-05-24,Mohali,"PCA Stadium, Mohali",Punjab Kings,Mumbai Indians,Mumbai Indians,field,176,3,139,6,Mumbai Indians,Punjab Kings,runs,37
+441,2015,2015-03-08,Bengaluru,Dr. DY Patil Sports Academy,Royal Challengers Bengaluru,Mumbai Indians,Mumbai Indians,bat,116,10,144,4,Mumbai Indians,Royal Challengers Bengaluru,runs,28
+442,2015,2015-03-10,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,field,148,2,142,10,Sunrisers Hyderabad,Delhi Capitals,wickets,9
+443,2015,2015-05-21,Mumbai,Wankhede Stadium,Mumbai Indians,Delhi Capitals,Delhi Capitals,field,153,9,129,7,Mumbai Indians,Delhi Capitals,wickets,3
+444,2015,2015-04-20,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,bat,163,5,191,7,Chennai Super Kings,Sunrisers Hyderabad,wickets,8
+445,2015,2015-03-11,Mohali,"PCA Stadium, Mohali",Punjab Kings,Chennai Super Kings,Punjab Kings,field,136,7,148,8,Chennai Super Kings,Punjab Kings,runs,12
+446,2015,2015-05-24,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,field,156,8,167,6,Mumbai Indians,Chennai Super Kings,wickets,3
+447,2015,2015-03-06,Mumbai,Wankhede Stadium,Mumbai Indians,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,141,7,140,6,Mumbai Indians,Royal Challengers Bengaluru,wickets,9
+448,2015,2015-04-24,Mumbai,Wankhede Stadium,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,field,96,4,124,10,Sunrisers Hyderabad,Mumbai Indians,runs,28
+449,2015,2015-03-18,Chennai,Holkar Cricket Stadium,Punjab Kings,Kolkata Knight Riders,Punjab Kings,field,135,2,212,8,Kolkata Knight Riders,Punjab Kings,runs,77
+450,2015,2015-05-24,Kolkata,Eden Gardens,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,field,164,4,178,7,Mumbai Indians,Kolkata Knight Riders,wickets,4
+451,2015,2015-05-22,Hyderabad,M. Chinnaswamy Stadium,Chennai Super Kings,Royal Challengers Bengaluru,Chennai Super Kings,field,170,10,156,2,Chennai Super Kings,Royal Challengers Bengaluru,runs,14
+452,2015,2015-03-08,Mumbai,Wankhede Stadium,Mumbai Indians,Chennai Super Kings,Mumbai Indians,field,157,4,166,4,Mumbai Indians,Chennai Super Kings,wickets,6
+453,2015,2015-05-07,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Kolkata Knight Riders,Royal Challengers Bengaluru,field,173,7,177,5,Royal Challengers Bengaluru,Kolkata Knight Riders,runs,4
+454,2015,2015-05-11,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,bat,143,9,161,2,Sunrisers Hyderabad,Punjab Kings,runs,18
+455,2015,2015-04-19,Delhi,Arun Jaitley Stadium,Delhi Capitals,Punjab Kings,Punjab Kings,bat,133,10,142,4,Punjab Kings,Delhi Capitals,wickets,7
+456,2015,2015-04-16,Kolkata,Eden Gardens,Kolkata Knight Riders,Royal Challengers Bengaluru,Kolkata Knight Riders,field,170,8,188,5,Kolkata Knight Riders,Royal Challengers Bengaluru,wickets,6
+457,2015,2015-03-03,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Delhi Capitals,Royal Challengers Bengaluru,bat,219,4,153,9,Royal Challengers Bengaluru,Delhi Capitals,runs,66
+458,2015,2015-05-08,Delhi,Arun Jaitley Stadium,Delhi Capitals,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,165,4,131,4,Delhi Capitals,Royal Challengers Bengaluru,wickets,2
+459,2015,2015-05-06,Kolkata,Eden Gardens,Kolkata Knight Riders,Punjab Kings,Punjab Kings,field,156,9,138,9,Kolkata Knight Riders,Punjab Kings,wickets,4
+460,2015,2015-03-21,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,bat,171,2,166,4,Sunrisers Hyderabad,Kolkata Knight Riders,runs,5
+461,2015,2015-05-24,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Punjab Kings,Rajasthan Royals,field,145,6,125,4,Rajasthan Royals,Punjab Kings,wickets,1
+462,2015,2015-03-08,Delhi,Arun Jaitley Stadium,Delhi Capitals,Mumbai Indians,Mumbai Indians,field,144,5,156,9,Mumbai Indians,Delhi Capitals,wickets,8
+463,2015,2015-05-22,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Punjab Kings,Chennai Super Kings,field,131,4,176,10,Chennai Super Kings,Punjab Kings,wickets,3
+464,2015,2015-03-01,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Rajasthan Royals,Rajasthan Royals,field,160,5,157,8,Royal Challengers Bengaluru,Rajasthan Royals,wickets,3
+465,2015,2015-05-17,Kolkata,Eden Gardens,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,150,3,152,4,Sunrisers Hyderabad,Kolkata Knight Riders,wickets,1
+466,2015,2015-04-12,Kolkata,Eden Gardens,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,bat,151,10,146,2,Kolkata Knight Riders,Rajasthan Royals,wickets,9
+467,2015,2015-04-05,Jaipur,Brabourne Stadium,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,field,143,9,165,8,Mumbai Indians,Rajasthan Royals,wickets,2
+468,2015,2015-03-01,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Royal Challengers Bengaluru,Rajasthan Royals,field,171,6,174,10,Royal Challengers Bengaluru,Rajasthan Royals,wickets,5
+469,2015,2015-04-21,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,bat,175,3,210,10,Sunrisers Hyderabad,Rajasthan Royals,runs,35
+470,2015,2015-05-14,Mumbai,Wankhede Stadium,Mumbai Indians,Punjab Kings,Punjab Kings,field,134,4,130,8,Mumbai Indians,Punjab Kings,wickets,5
+471,2015,2015-05-16,Mohali,"PCA Stadium, Mohali",Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,191,8,153,5,Sunrisers Hyderabad,Punjab Kings,wickets,9
+472,2015,2015-05-04,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,field,152,6,102,7,Chennai Super Kings,Rajasthan Royals,wickets,3
+473,2015,2015-05-13,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Royal Challengers Bengaluru,Royal Challengers Bengaluru,bat,142,4,183,3,Royal Challengers Bengaluru,Sunrisers Hyderabad,runs,41
+474,2015,2015-04-20,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,bat,132,2,111,3,Chennai Super Kings,Delhi Capitals,runs,21
+475,2015,2015-05-21,Mohali,"PCA Stadium, Mohali",Punjab Kings,Delhi Capitals,Punjab Kings,bat,143,3,131,2,Punjab Kings,Delhi Capitals,wickets,7
+476,2015,2015-03-28,Mohali,"PCA Stadium, Mohali",Punjab Kings,Royal Challengers Bengaluru,Punjab Kings,field,156,4,191,9,Royal Challengers Bengaluru,Punjab Kings,wickets,1
+477,2015,2015-05-06,Mumbai,Wankhede Stadium,Mumbai Indians,Royal Challengers Bengaluru,Royal Challengers Bengaluru,bat,159,10,138,10,Mumbai Indians,Royal Challengers Bengaluru,runs,21
+478,2015,2015-04-25,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Punjab Kings,Punjab Kings,bat,197,2,161,4,Rajasthan Royals,Punjab Kings,runs,36
+479,2015,2015-05-23,Mumbai,Wankhede Stadium,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,145,5,109,10,Mumbai Indians,Rajasthan Royals,runs,36
+480,2015,2015-03-20,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Punjab Kings,Royal Challengers Bengaluru,field,182,10,150,7,Royal Challengers Bengaluru,Punjab Kings,wickets,5
+481,2016,2016-04-07,Kolkata,BRSABV Ekana Stadium,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,field,163,5,150,5,Chennai Super Kings,Mumbai Indians,runs,13
+482,2016,2016-03-03,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,field,145,7,175,4,Mumbai Indians,Sunrisers Hyderabad,runs,30
+483,2016,2016-05-11,Mohali,"PCA Stadium, Mohali",Punjab Kings,Delhi Capitals,Delhi Capitals,field,159,10,161,2,Delhi Capitals,Punjab Kings,wickets,6
+484,2016,2016-05-05,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,bat,164,10,156,6,Sunrisers Hyderabad,Punjab Kings,wickets,4
+485,2016,2016-05-25,Delhi,Arun Jaitley Stadium,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,bat,129,2,147,10,Chennai Super Kings,Delhi Capitals,wickets,7
+486,2016,2016-03-22,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,bat,191,9,145,7,Delhi Capitals,Sunrisers Hyderabad,runs,46
+487,2016,2016-04-16,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,field,150,6,155,4,Chennai Super Kings,Rajasthan Royals,wickets,4
+488,2016,2016-04-09,Mohali,Dr. DY Patil Sports Academy,Punjab Kings,Mumbai Indians,Punjab Kings,bat,191,5,175,8,Mumbai Indians,Punjab Kings,wickets,6
+489,2016,2016-05-14,Delhi,Arun Jaitley Stadium,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,bat,178,5,188,3,Sunrisers Hyderabad,Delhi Capitals,wickets,4
+490,2016,2016-03-28,Kolkata,Narendra Modi Stadium,Delhi Capitals,Punjab Kings,Delhi Capitals,field,154,2,157,4,Delhi Capitals,Punjab Kings,wickets,8
+491,2016,2016-04-04,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,field,179,6,186,6,Chennai Super Kings,Rajasthan Royals,runs,7
+492,2016,2016-04-24,Delhi,Arun Jaitley Stadium,Delhi Capitals,Royal Challengers Bengaluru,Delhi Capitals,field,180,6,150,9,Delhi Capitals,Royal Challengers Bengaluru,runs,30
+493,2016,2016-04-04,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Punjab Kings,Punjab Kings,field,197,6,179,7,Chennai Super Kings,Punjab Kings,runs,18
+494,2016,2016-04-22,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Mumbai Indians,Royal Challengers Bengaluru,field,155,10,176,4,Mumbai Indians,Royal Challengers Bengaluru,wickets,6
+495,2016,2016-03-21,Delhi,Arun Jaitley Stadium,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,bat,155,8,177,6,Rajasthan Royals,Delhi Capitals,wickets,3
+496,2016,2016-03-11,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,116,8,142,3,Rajasthan Royals,Sunrisers Hyderabad,runs,26
+497,2016,2016-04-24,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Chennai Super Kings,Chennai Super Kings,field,177,6,163,8,Chennai Super Kings,Royal Challengers Bengaluru,wickets,8
+498,2016,2016-05-08,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Rajasthan Royals,Rajasthan Royals,bat,153,4,160,2,Royal Challengers Bengaluru,Rajasthan Royals,runs,7
+499,2016,2016-03-16,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,field,180,8,135,3,Sunrisers Hyderabad,Rajasthan Royals,runs,45
+500,2016,2016-03-21,Mumbai,Wankhede Stadium,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,field,144,3,161,3,Kolkata Knight Riders,Mumbai Indians,wickets,3
+501,2016,2016-03-17,Delhi,Sawai Mansingh Stadium,Mumbai Indians,Punjab Kings,Mumbai Indians,field,156,6,191,9,Mumbai Indians,Punjab Kings,runs,35
+502,2016,2016-05-09,Kolkata,Eden Gardens,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,field,185,7,179,7,Kolkata Knight Riders,Mumbai Indians,wickets,8
+503,2016,2016-05-21,Mohali,"PCA Stadium, Mohali",Punjab Kings,Kolkata Knight Riders,Punjab Kings,bat,172,10,160,4,Kolkata Knight Riders,Punjab Kings,wickets,7
+504,2016,2016-03-15,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Punjab Kings,Punjab Kings,field,173,9,145,10,Punjab Kings,Rajasthan Royals,runs,28
+505,2016,2016-05-27,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Sunrisers Hyderabad,Sunrisers Hyderabad,field,165,6,127,2,Royal Challengers Bengaluru,Sunrisers Hyderabad,runs,38
+506,2016,2016-05-16,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Kolkata Knight Riders,Royal Challengers Bengaluru,field,197,9,171,10,Royal Challengers Bengaluru,Kolkata Knight Riders,runs,26
+507,2016,2016-05-12,Delhi,Wankhede Stadium,Rajasthan Royals,Royal Challengers Bengaluru,Rajasthan Royals,field,97,6,123,5,Royal Challengers Bengaluru,Rajasthan Royals,runs,26
+508,2016,2016-04-03,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,181,4,168,8,Chennai Super Kings,Kolkata Knight Riders,wickets,4
+509,2016,2016-03-28,Mohali,"PCA Stadium, Mohali",Punjab Kings,Royal Challengers Bengaluru,Punjab Kings,field,125,6,151,6,Royal Challengers Bengaluru,Punjab Kings,wickets,7
+510,2016,2016-03-11,Mumbai,Wankhede Stadium,Mumbai Indians,Rajasthan Royals,Mumbai Indians,field,141,9,160,9,Mumbai Indians,Rajasthan Royals,wickets,8
+511,2016,2016-04-09,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,field,129,2,170,4,Kolkata Knight Riders,Rajasthan Royals,runs,41
+512,2016,2016-03-16,Kolkata,Eden Gardens,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,field,138,5,169,3,Chennai Super Kings,Kolkata Knight Riders,runs,31
+513,2016,2016-04-03,Kolkata,Eden Gardens,Kolkata Knight Riders,Punjab Kings,Punjab Kings,field,171,9,145,7,Kolkata Knight Riders,Punjab Kings,wickets,1
+514,2016,2016-03-27,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,bat,147,8,122,3,Chennai Super Kings,Sunrisers Hyderabad,wickets,3
+515,2016,2016-03-24,Kolkata,Eden Gardens,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,field,133,3,135,5,Delhi Capitals,Kolkata Knight Riders,wickets,8
+516,2016,2016-04-06,Hyderabad,Narendra Modi Stadium,Royal Challengers Bengaluru,Punjab Kings,Royal Challengers Bengaluru,bat,180,5,151,9,Royal Challengers Bengaluru,Punjab Kings,wickets,5
+517,2016,2016-04-16,Mohali,"PCA Stadium, Mohali",Punjab Kings,Sunrisers Hyderabad,Punjab Kings,field,113,10,147,10,Sunrisers Hyderabad,Punjab Kings,runs,34
+518,2016,2016-03-21,Kolkata,Eden Gardens,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,field,180,2,169,5,Kolkata Knight Riders,Sunrisers Hyderabad,runs,11
+519,2016,2016-03-02,Mohali,"PCA Stadium, Mohali",Punjab Kings,Rajasthan Royals,Punjab Kings,field,143,6,201,3,Punjab Kings,Rajasthan Royals,wickets,4
+520,2016,2016-03-16,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Royal Challengers Bengaluru,Royal Challengers Bengaluru,bat,126,7,131,3,Royal Challengers Bengaluru,Sunrisers Hyderabad,runs,5
+521,2016,2016-05-18,Delhi,Arun Jaitley Stadium,Delhi Capitals,Mumbai Indians,Mumbai Indians,field,168,2,141,2,Mumbai Indians,Delhi Capitals,wickets,3
+522,2016,2016-03-23,Mohali,"PCA Stadium, Mohali",Punjab Kings,Chennai Super Kings,Punjab Kings,field,141,10,152,7,Chennai Super Kings,Punjab Kings,wickets,4
+523,2016,2016-04-18,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,field,201,2,205,9,Chennai Super Kings,Delhi Capitals,wickets,9
+524,2016,2016-04-28,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,field,173,10,187,7,Rajasthan Royals,Delhi Capitals,wickets,8
+525,2016,2016-04-15,Mumbai,Wankhede Stadium,Mumbai Indians,Royal Challengers Bengaluru,Mumbai Indians,bat,164,9,159,6,Mumbai Indians,Royal Challengers Bengaluru,wickets,9
+526,2016,2016-04-24,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,bat,150,2,161,7,Kolkata Knight Riders,Sunrisers Hyderabad,runs,11
+527,2016,2016-05-10,Mumbai,Wankhede Stadium,Mumbai Indians,Delhi Capitals,Delhi Capitals,field,185,9,175,10,Mumbai Indians,Delhi Capitals,runs,10
+528,2016,2016-03-28,Kolkata,Eden Gardens,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,field,139,3,122,2,Kolkata Knight Riders,Rajasthan Royals,runs,17
+529,2016,2016-05-23,Kolkata,Eden Gardens,Kolkata Knight Riders,Royal Challengers Bengaluru,Kolkata Knight Riders,bat,146,2,142,8,Kolkata Knight Riders,Royal Challengers Bengaluru,wickets,9
+530,2016,2016-05-16,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,bat,198,3,173,2,Rajasthan Royals,Mumbai Indians,runs,25
+531,2016,2016-05-09,Hyderabad,Holkar Cricket Stadium,Chennai Super Kings,Royal Challengers Bengaluru,Chennai Super Kings,field,172,8,169,7,Chennai Super Kings,Royal Challengers Bengaluru,runs,3
+532,2016,2016-03-24,Mumbai,Wankhede Stadium,Mumbai Indians,Chennai Super Kings,Mumbai Indians,field,172,3,191,5,Chennai Super Kings,Mumbai Indians,runs,19
+533,2016,2016-05-24,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Delhi Capitals,Delhi Capitals,bat,153,10,190,5,Royal Challengers Bengaluru,Delhi Capitals,runs,37
+534,2016,2016-03-26,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,field,193,7,206,9,Chennai Super Kings,Sunrisers Hyderabad,wickets,2
+535,2016,2016-04-18,Delhi,Arun Jaitley Stadium,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,bat,134,4,133,10,Delhi Capitals,Kolkata Knight Riders,wickets,6
+536,2016,2016-05-18,Mohali,Dr. DY Patil Sports Academy,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,121,8,168,7,Sunrisers Hyderabad,Mumbai Indians,runs,47
+537,2016,2016-05-02,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,bat,155,9,187,9,Sunrisers Hyderabad,Kolkata Knight Riders,wickets,1
+538,2016,2016-03-28,Mumbai,Eden Gardens,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,field,148,6,176,2,Chennai Super Kings,Rajasthan Royals,wickets,4
+539,2016,2016-03-02,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,140,10,158,10,Rajasthan Royals,Sunrisers Hyderabad,runs,18
+540,2016,2016-03-19,Kolkata,Eden Gardens,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,bat,164,5,152,5,Kolkata Knight Riders,Chennai Super Kings,wickets,5
+541,2017,2017-03-13,Kolkata,Eden Gardens,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,field,143,2,140,10,Kolkata Knight Riders,Chennai Super Kings,wickets,5
+542,2017,2017-04-13,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Sunrisers Hyderabad,Royal Challengers Bengaluru,bat,160,9,168,10,Sunrisers Hyderabad,Royal Challengers Bengaluru,runs,8
+543,2017,2017-03-09,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,bat,158,10,134,5,Sunrisers Hyderabad,Rajasthan Royals,runs,24
+544,2017,2017-04-12,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Punjab Kings,Punjab Kings,field,164,3,143,3,Rajasthan Royals,Punjab Kings,wickets,7
+545,2017,2017-04-20,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,bat,135,2,167,6,Rajasthan Royals,Kolkata Knight Riders,runs,32
+546,2017,2017-03-22,Mumbai,Wankhede Stadium,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,181,9,153,2,Mumbai Indians,Rajasthan Royals,runs,28
+547,2017,2017-04-01,Kolkata,Eden Gardens,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,bat,170,2,161,5,Kolkata Knight Riders,Sunrisers Hyderabad,runs,9
+548,2017,2017-05-18,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,field,148,9,130,2,Rajasthan Royals,Delhi Capitals,wickets,4
+549,2017,2017-03-09,Kolkata,Eden Gardens,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,field,140,4,120,2,Kolkata Knight Riders,Delhi Capitals,wickets,9
+550,2017,2017-03-13,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,field,175,6,159,2,Sunrisers Hyderabad,Punjab Kings,wickets,1
+551,2017,2017-04-17,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,147,2,153,6,Kolkata Knight Riders,Chennai Super Kings,wickets,4
+552,2017,2017-03-17,Mohali,Holkar Cricket Stadium,Punjab Kings,Royal Challengers Bengaluru,Royal Challengers Bengaluru,bat,142,10,148,3,Royal Challengers Bengaluru,Punjab Kings,runs,6
+553,2017,2017-04-24,Mohali,"PCA Stadium, Mohali",Royal Challengers Bengaluru,Chennai Super Kings,Royal Challengers Bengaluru,field,218,10,187,6,Royal Challengers Bengaluru,Chennai Super Kings,wickets,8
+554,2017,2017-05-09,Mumbai,Wankhede Stadium,Mumbai Indians,Punjab Kings,Punjab Kings,bat,175,7,174,6,Mumbai Indians,Punjab Kings,runs,1
+555,2017,2017-03-11,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Royal Challengers Bengaluru,Royal Challengers Bengaluru,bat,144,2,173,10,Royal Challengers Bengaluru,Rajasthan Royals,wickets,4
+556,2017,2017-05-05,Kolkata,Rajiv Gandhi Intl. Stadium,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,bat,141,10,95,5,Chennai Super Kings,Delhi Capitals,wickets,4
+557,2017,2017-03-21,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Royal Challengers Bengaluru,Royal Challengers Bengaluru,bat,144,9,155,10,Royal Challengers Bengaluru,Chennai Super Kings,runs,11
+558,2017,2017-05-19,Mohali,"PCA Stadium, Mohali",Punjab Kings,Mumbai Indians,Punjab Kings,field,168,10,178,4,Mumbai Indians,Punjab Kings,wickets,3
+559,2017,2017-04-10,Chennai,Dr. DY Patil Sports Academy,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,bat,195,4,161,2,Chennai Super Kings,Mumbai Indians,wickets,7
+560,2017,2017-03-01,Mumbai,Wankhede Stadium,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,field,150,5,142,3,Mumbai Indians,Sunrisers Hyderabad,runs,8
+561,2017,2017-05-01,Mohali,"PCA Stadium, Mohali",Punjab Kings,Rajasthan Royals,Rajasthan Royals,bat,143,5,190,5,Rajasthan Royals,Punjab Kings,runs,47
+562,2017,2017-04-16,Mumbai,Wankhede Stadium,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,field,172,9,154,7,Mumbai Indians,Chennai Super Kings,runs,18
+563,2017,2017-04-14,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Rajasthan Royals,Royal Challengers Bengaluru,field,171,2,157,8,Royal Challengers Bengaluru,Rajasthan Royals,runs,14
+564,2017,2017-05-11,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,field,158,3,184,4,Sunrisers Hyderabad,Delhi Capitals,wickets,8
+565,2017,2017-05-21,Jaipur,Narendra Modi Stadium,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,field,143,8,159,7,Chennai Super Kings,Rajasthan Royals,wickets,9
+566,2017,2017-05-13,Mumbai,Arun Jaitley Stadium,Delhi Capitals,Mumbai Indians,Delhi Capitals,field,128,2,155,5,Mumbai Indians,Delhi Capitals,wickets,1
+567,2017,2017-04-06,Delhi,Arun Jaitley Stadium,Delhi Capitals,Royal Challengers Bengaluru,Delhi Capitals,field,164,9,124,8,Delhi Capitals,Royal Challengers Bengaluru,wickets,5
+568,2017,2017-05-17,Delhi,Arun Jaitley Stadium,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,field,183,4,206,9,Sunrisers Hyderabad,Delhi Capitals,wickets,2
+569,2017,2017-03-15,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,field,155,7,181,9,Sunrisers Hyderabad,Kolkata Knight Riders,runs,26
+570,2017,2017-05-24,Kolkata,Eden Gardens,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,field,141,3,175,6,Rajasthan Royals,Kolkata Knight Riders,wickets,3
+571,2017,2017-05-06,Delhi,Arun Jaitley Stadium,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,field,150,7,183,3,Kolkata Knight Riders,Delhi Capitals,wickets,9
+572,2017,2017-03-28,Kolkata,Eden Gardens,Kolkata Knight Riders,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,157,4,151,7,Kolkata Knight Riders,Royal Challengers Bengaluru,runs,6
+573,2017,2017-03-05,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Kolkata Knight Riders,Royal Challengers Bengaluru,bat,171,9,161,6,Royal Challengers Bengaluru,Kolkata Knight Riders,runs,10
+574,2017,2017-05-16,Delhi,MA Chidambaram Stadium,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,bat,210,9,136,10,Chennai Super Kings,Rajasthan Royals,runs,74
+575,2017,2017-03-18,Mohali,"PCA Stadium, Mohali",Punjab Kings,Chennai Super Kings,Chennai Super Kings,bat,165,9,169,3,Chennai Super Kings,Punjab Kings,runs,4
+576,2017,2017-03-28,Kolkata,Eden Gardens,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,field,169,4,163,2,Kolkata Knight Riders,Mumbai Indians,wickets,1
+577,2017,2017-04-06,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Mumbai Indians,Mumbai Indians,field,190,3,191,2,Mumbai Indians,Royal Challengers Bengaluru,runs,1
+578,2017,2017-03-03,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,181,10,160,4,Chennai Super Kings,Sunrisers Hyderabad,wickets,6
+579,2017,2017-03-10,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Royal Challengers Bengaluru,Royal Challengers Bengaluru,bat,154,8,165,3,Sunrisers Hyderabad,Royal Challengers Bengaluru,wickets,9
+580,2017,2017-03-23,Mumbai,Wankhede Stadium,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,field,167,6,177,7,Mumbai Indians,Kolkata Knight Riders,wickets,9
+581,2017,2017-04-20,Delhi,Arun Jaitley Stadium,Delhi Capitals,Chennai Super Kings,Delhi Capitals,bat,147,10,123,3,Delhi Capitals,Chennai Super Kings,wickets,5
+582,2017,2017-05-21,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Punjab Kings,Punjab Kings,field,168,7,148,4,Royal Challengers Bengaluru,Punjab Kings,wickets,9
+583,2017,2017-03-04,Mumbai,Wankhede Stadium,Mumbai Indians,Delhi Capitals,Mumbai Indians,field,116,5,158,6,Mumbai Indians,Delhi Capitals,runs,42
+584,2017,2017-04-12,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,field,111,8,118,8,Sunrisers Hyderabad,Rajasthan Royals,runs,7
+585,2017,2017-04-10,Mohali,"PCA Stadium, Mohali",Punjab Kings,Delhi Capitals,Punjab Kings,field,181,5,154,6,Punjab Kings,Delhi Capitals,wickets,2
+586,2017,2017-05-19,Delhi,Arun Jaitley Stadium,Delhi Capitals,Punjab Kings,Punjab Kings,bat,172,3,183,7,Punjab Kings,Delhi Capitals,wickets,7
+587,2017,2017-04-26,Mohali,"PCA Stadium, Mohali",Punjab Kings,Kolkata Knight Riders,Punjab Kings,bat,152,5,150,7,Kolkata Knight Riders,Punjab Kings,wickets,8
+588,2017,2017-04-24,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,bat,200,9,152,10,Mumbai Indians,Rajasthan Royals,wickets,8
+589,2017,2017-03-19,Kolkata,Eden Gardens,Kolkata Knight Riders,Punjab Kings,Punjab Kings,field,131,7,109,10,Kolkata Knight Riders,Punjab Kings,runs,22
+590,2017,2017-04-13,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Punjab Kings,Punjab Kings,field,173,4,159,6,Chennai Super Kings,Punjab Kings,runs,14
+591,2017,2017-04-23,Mohali,"PCA Stadium, Mohali",Punjab Kings,Sunrisers Hyderabad,Punjab Kings,field,142,8,173,4,Sunrisers Hyderabad,Punjab Kings,runs,31
+592,2017,2017-04-07,Mumbai,Brabourne Stadium,Mumbai Indians,Royal Challengers Bengaluru,Royal Challengers Bengaluru,bat,164,9,154,5,Mumbai Indians,Royal Challengers Bengaluru,wickets,8
+593,2017,2017-04-17,Delhi,Arun Jaitley Stadium,Delhi Capitals,Rajasthan Royals,Delhi Capitals,bat,156,2,130,5,Delhi Capitals,Rajasthan Royals,runs,26
+594,2017,2017-05-28,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,field,184,4,130,5,Mumbai Indians,Sunrisers Hyderabad,wickets,8
+595,2017,2017-03-24,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Delhi Capitals,Delhi Capitals,field,122,3,94,10,Royal Challengers Bengaluru,Delhi Capitals,runs,28
+596,2017,2017-04-02,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,bat,163,10,176,3,Chennai Super Kings,Sunrisers Hyderabad,runs,13
+597,2017,2017-05-25,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Sunrisers Hyderabad,Royal Challengers Bengaluru,field,174,2,180,3,Royal Challengers Bengaluru,Sunrisers Hyderabad,wickets,1
+598,2017,2017-04-25,Kolkata,Eden Gardens,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,field,154,5,174,6,Kolkata Knight Riders,Rajasthan Royals,wickets,9
+599,2017,2017-03-20,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Kolkata Knight Riders,Royal Challengers Bengaluru,field,163,4,143,6,Royal Challengers Bengaluru,Kolkata Knight Riders,runs,20
+600,2017,2017-03-23,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,field,157,7,189,10,Sunrisers Hyderabad,Rajasthan Royals,wickets,5
+601,2018,2018-04-25,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Royal Challengers Bengaluru,Rajasthan Royals,bat,169,7,166,9,Rajasthan Royals,Royal Challengers Bengaluru,wickets,3
+602,2018,2018-04-18,Mumbai,Wankhede Stadium,Mumbai Indians,Chennai Super Kings,Mumbai Indians,field,131,3,144,7,Chennai Super Kings,Mumbai Indians,runs,13
+603,2018,2018-04-13,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,field,179,5,151,10,Sunrisers Hyderabad,Kolkata Knight Riders,runs,28
+604,2018,2018-05-08,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,bat,173,8,200,8,Punjab Kings,Sunrisers Hyderabad,wickets,9
+605,2018,2018-05-04,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Punjab Kings,Chennai Super Kings,bat,123,9,100,3,Chennai Super Kings,Punjab Kings,wickets,6
+606,2018,2018-05-27,Mohali,"PCA Stadium, Mohali",Punjab Kings,Sunrisers Hyderabad,Punjab Kings,field,136,8,141,3,Punjab Kings,Sunrisers Hyderabad,runs,5
+607,2018,2018-03-19,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Sunrisers Hyderabad,Sunrisers Hyderabad,field,174,2,153,3,Royal Challengers Bengaluru,Sunrisers Hyderabad,runs,21
+608,2018,2018-05-19,Mumbai,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Royal Challengers Bengaluru,Sunrisers Hyderabad,field,156,9,162,10,Royal Challengers Bengaluru,Sunrisers Hyderabad,wickets,7
+609,2018,2018-05-12,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Royal Challengers Bengaluru,Chennai Super Kings,field,149,7,166,6,Chennai Super Kings,Royal Challengers Bengaluru,wickets,7
+610,2018,2018-03-01,Mumbai,Eden Gardens,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,field,166,6,185,2,Sunrisers Hyderabad,Mumbai Indians,wickets,9
+611,2018,2018-04-23,Delhi,Arun Jaitley Stadium,Delhi Capitals,Mumbai Indians,Mumbai Indians,bat,185,6,172,2,Delhi Capitals,Mumbai Indians,runs,13
+612,2018,2018-03-22,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,bat,171,8,186,8,Kolkata Knight Riders,Rajasthan Royals,wickets,9
+613,2018,2018-04-28,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,field,219,8,179,7,Sunrisers Hyderabad,Mumbai Indians,wickets,3
+614,2018,2018-03-03,Delhi,Arun Jaitley Stadium,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,field,119,2,150,4,Delhi Capitals,Kolkata Knight Riders,wickets,7
+615,2018,2018-04-18,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,field,184,8,165,4,Delhi Capitals,Sunrisers Hyderabad,wickets,9
+616,2018,2018-05-16,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,field,200,4,188,8,Chennai Super Kings,Rajasthan Royals,runs,12
+617,2018,2018-03-19,Delhi,Arun Jaitley Stadium,Delhi Capitals,Royal Challengers Bengaluru,Delhi Capitals,field,133,8,142,10,Royal Challengers Bengaluru,Delhi Capitals,wickets,1
+618,2018,2018-05-24,Delhi,Arun Jaitley Stadium,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,field,159,9,141,3,Delhi Capitals,Rajasthan Royals,runs,18
+619,2018,2018-03-16,Kolkata,Eden Gardens,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,field,174,3,163,10,Kolkata Knight Riders,Rajasthan Royals,runs,11
+620,2018,2018-03-16,Mohali,"PCA Stadium, Mohali",Punjab Kings,Rajasthan Royals,Punjab Kings,field,147,6,165,2,Rajasthan Royals,Punjab Kings,wickets,9
+621,2018,2018-04-06,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,162,7,155,8,Rajasthan Royals,Sunrisers Hyderabad,wickets,5
+622,2018,2018-05-02,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,151,6,132,2,Chennai Super Kings,Kolkata Knight Riders,wickets,3
+623,2018,2018-03-17,Mumbai,Wankhede Stadium,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,bat,114,2,160,6,Kolkata Knight Riders,Mumbai Indians,wickets,2
+624,2018,2018-05-04,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Chennai Super Kings,Chennai Super Kings,bat,176,6,131,6,Royal Challengers Bengaluru,Chennai Super Kings,wickets,1
+625,2018,2018-04-06,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,bat,160,4,148,6,Rajasthan Royals,Delhi Capitals,runs,12
+626,2018,2018-04-25,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Punjab Kings,Royal Challengers Bengaluru,bat,158,3,143,4,Royal Challengers Bengaluru,Punjab Kings,runs,15
+627,2018,2018-05-09,Jaipur,Arun Jaitley Stadium,Punjab Kings,Kolkata Knight Riders,Punjab Kings,field,151,4,175,5,Kolkata Knight Riders,Punjab Kings,wickets,1
+628,2018,2018-05-25,Delhi,Arun Jaitley Stadium,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,bat,161,8,146,9,Delhi Capitals,Sunrisers Hyderabad,wickets,8
+629,2018,2018-04-26,Jaipur,Narendra Modi Stadium,Kolkata Knight Riders,Royal Challengers Bengaluru,Royal Challengers Bengaluru,bat,165,4,145,10,Kolkata Knight Riders,Royal Challengers Bengaluru,wickets,1
+630,2018,2018-05-21,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,bat,160,2,188,3,Rajasthan Royals,Sunrisers Hyderabad,wickets,7
+631,2018,2018-05-22,Delhi,Dr. DY Patil Sports Academy,Punjab Kings,Mumbai Indians,Mumbai Indians,field,156,6,145,8,Mumbai Indians,Punjab Kings,wickets,4
+632,2018,2018-03-01,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,field,125,4,125,7,Chennai Super Kings,Rajasthan Royals,runs,5
+633,2018,2018-03-01,Mohali,"PCA Stadium, Mohali",Punjab Kings,Delhi Capitals,Punjab Kings,field,169,5,181,6,Delhi Capitals,Punjab Kings,wickets,4
+634,2018,2018-03-28,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,bat,154,5,163,3,Mumbai Indians,Rajasthan Royals,runs,9
+635,2018,2018-04-10,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,bat,146,4,168,3,Chennai Super Kings,Sunrisers Hyderabad,runs,22
+636,2018,2018-03-25,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Kolkata Knight Riders,Royal Challengers Bengaluru,field,140,6,159,8,Royal Challengers Bengaluru,Kolkata Knight Riders,wickets,5
+637,2018,2018-03-15,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Mumbai Indians,Royal Challengers Bengaluru,field,153,7,145,2,Royal Challengers Bengaluru,Mumbai Indians,wickets,5
+638,2018,2018-03-18,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Rajasthan Royals,Royal Challengers Bengaluru,field,161,4,162,9,Royal Challengers Bengaluru,Rajasthan Royals,runs,1
+639,2018,2018-03-03,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,bat,176,3,156,9,Chennai Super Kings,Sunrisers Hyderabad,wickets,2
+640,2018,2018-05-21,Mumbai,Wankhede Stadium,Mumbai Indians,Delhi Capitals,Delhi Capitals,field,141,2,191,9,Delhi Capitals,Mumbai Indians,runs,50
+641,2018,2018-05-01,Delhi,Arun Jaitley Stadium,Delhi Capitals,Punjab Kings,Delhi Capitals,field,176,6,169,4,Delhi Capitals,Punjab Kings,wickets,7
+642,2018,2018-03-13,Kolkata,Eden Gardens,Kolkata Knight Riders,Punjab Kings,Punjab Kings,field,151,3,138,10,Kolkata Knight Riders,Punjab Kings,runs,13
+643,2018,2018-03-21,Hyderabad,Arun Jaitley Stadium,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,field,143,7,166,7,Chennai Super Kings,Mumbai Indians,wickets,7
+644,2018,2018-05-07,Chennai,Rajiv Gandhi Intl. Stadium,Mumbai Indians,Punjab Kings,Punjab Kings,bat,155,7,164,3,Mumbai Indians,Punjab Kings,wickets,5
+645,2018,2018-05-23,Kolkata,Eden Gardens,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,bat,223,5,149,6,Mumbai Indians,Kolkata Knight Riders,wickets,2
+646,2018,2018-03-07,Kolkata,Eden Gardens,Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders,bat,168,9,137,5,Delhi Capitals,Kolkata Knight Riders,runs,31
+647,2018,2018-04-01,Kolkata,Eden Gardens,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,bat,183,10,180,6,Kolkata Knight Riders,Sunrisers Hyderabad,wickets,9
+648,2018,2018-03-26,Mohali,"PCA Stadium, Mohali",Punjab Kings,Chennai Super Kings,Punjab Kings,field,126,2,150,8,Chennai Super Kings,Punjab Kings,runs,24
+649,2018,2018-03-02,Mohali,"PCA Stadium, Mohali",Punjab Kings,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,144,10,135,4,Royal Challengers Bengaluru,Punjab Kings,runs,9
+650,2018,2018-05-21,Delhi,Arun Jaitley Stadium,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,field,195,9,154,2,Chennai Super Kings,Delhi Capitals,runs,41
+651,2018,2018-05-03,Mumbai,Wankhede Stadium,Mumbai Indians,Royal Challengers Bengaluru,Mumbai Indians,field,144,6,124,3,Mumbai Indians,Royal Challengers Bengaluru,wickets,3
+652,2018,2018-04-11,Mumbai,Wankhede Stadium,Mumbai Indians,Rajasthan Royals,Mumbai Indians,field,123,5,193,3,Mumbai Indians,Rajasthan Royals,runs,70
+653,2018,2018-03-19,Kolkata,Eden Gardens,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,field,143,10,192,4,Chennai Super Kings,Kolkata Knight Riders,wickets,4
+654,2018,2018-03-15,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Delhi Capitals,Royal Challengers Bengaluru,bat,140,8,135,4,Royal Challengers Bengaluru,Delhi Capitals,wickets,9
+655,2018,2018-04-03,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,field,150,8,143,4,Chennai Super Kings,Delhi Capitals,runs,7
+656,2018,2018-03-05,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Punjab Kings,Rajasthan Royals,bat,193,6,190,8,Punjab Kings,Rajasthan Royals,wickets,3
+657,2018,2018-05-16,Mohali,"PCA Stadium, Mohali",Punjab Kings,Rajasthan Royals,Rajasthan Royals,bat,144,4,161,2,Rajasthan Royals,Punjab Kings,runs,17
+658,2018,2018-05-08,Kolkata,Eden Gardens,Kolkata Knight Riders,Royal Challengers Bengaluru,Kolkata Knight Riders,bat,186,6,160,7,Kolkata Knight Riders,Royal Challengers Bengaluru,wickets,1
+659,2018,2018-04-25,Mohali,"PCA Stadium, Mohali",Punjab Kings,Kolkata Knight Riders,Punjab Kings,field,149,10,206,10,Kolkata Knight Riders,Punjab Kings,runs,57
+660,2018,2018-03-06,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Royal Challengers Bengaluru,Rajasthan Royals,bat,154,3,147,4,Rajasthan Royals,Royal Challengers Bengaluru,wickets,8
+661,2019,2019-04-05,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Royal Challengers Bengaluru,Royal Challengers Bengaluru,bat,165,4,162,2,Sunrisers Hyderabad,Royal Challengers Bengaluru,runs,3
+662,2019,2019-04-20,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Mumbai Indians,Mumbai Indians,field,190,4,168,7,Mumbai Indians,Royal Challengers Bengaluru,runs,22
+663,2019,2019-04-28,Mumbai,Wankhede Stadium,Mumbai Indians,Punjab Kings,Mumbai Indians,field,127,10,131,5,Mumbai Indians,Punjab Kings,runs,4
+664,2019,2019-05-14,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,bat,138,9,111,6,Rajasthan Royals,Delhi Capitals,runs,27
+665,2019,2019-05-01,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,field,165,8,199,5,Rajasthan Royals,Kolkata Knight Riders,runs,34
+666,2019,2019-04-17,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Punjab Kings,Chennai Super Kings,field,148,9,125,10,Chennai Super Kings,Punjab Kings,runs,23
+667,2019,2019-05-24,Mumbai,Wankhede Stadium,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,bat,137,3,129,10,Mumbai Indians,Sunrisers Hyderabad,runs,8
+668,2019,2019-03-16,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,field,176,6,121,5,Chennai Super Kings,Kolkata Knight Riders,runs,55
+669,2019,2019-05-13,Mumbai,Wankhede Stadium,Mumbai Indians,Chennai Super Kings,Mumbai Indians,field,135,2,161,9,Mumbai Indians,Chennai Super Kings,wickets,3
+670,2019,2019-05-02,Mohali,"PCA Stadium, Mohali",Punjab Kings,Delhi Capitals,Delhi Capitals,field,109,2,153,3,Delhi Capitals,Punjab Kings,wickets,6
+671,2019,2019-05-11,Mohali,"PCA Stadium, Mohali",Punjab Kings,Mumbai Indians,Mumbai Indians,field,171,10,179,5,Mumbai Indians,Punjab Kings,runs,8
+672,2019,2019-04-12,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Chennai Super Kings,Royal Challengers Bengaluru,field,107,7,137,2,Chennai Super Kings,Royal Challengers Bengaluru,runs,30
+673,2019,2019-05-23,Delhi,Arun Jaitley Stadium,Delhi Capitals,Royal Challengers Bengaluru,Delhi Capitals,field,147,4,164,10,Delhi Capitals,Royal Challengers Bengaluru,runs,17
+674,2019,2019-05-25,Delhi,Arun Jaitley Stadium,Delhi Capitals,Punjab Kings,Delhi Capitals,field,162,10,170,3,Punjab Kings,Delhi Capitals,wickets,4
+675,2019,2019-03-12,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,field,157,10,166,8,Kolkata Knight Riders,Sunrisers Hyderabad,wickets,1
+676,2019,2019-05-12,Kolkata,Eden Gardens,Kolkata Knight Riders,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,178,3,151,9,Kolkata Knight Riders,Royal Challengers Bengaluru,wickets,8
+677,2019,2019-04-06,Delhi,Arun Jaitley Stadium,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,field,134,9,162,3,Delhi Capitals,Sunrisers Hyderabad,runs,28
+678,2019,2019-04-05,Delhi,Arun Jaitley Stadium,Delhi Capitals,Chennai Super Kings,Delhi Capitals,field,158,6,189,3,Delhi Capitals,Chennai Super Kings,runs,31
+679,2019,2019-04-15,Mohali,"PCA Stadium, Mohali",Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,field,141,10,133,4,Chennai Super Kings,Sunrisers Hyderabad,wickets,6
+680,2019,2019-05-11,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,bat,151,2,148,5,Chennai Super Kings,Rajasthan Royals,wickets,7
+681,2019,2019-04-19,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,field,224,10,154,10,Chennai Super Kings,Sunrisers Hyderabad,wickets,8
+682,2019,2019-03-05,Mohali,"PCA Stadium, Mohali",Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,163,5,154,9,Punjab Kings,Sunrisers Hyderabad,wickets,5
+683,2019,2019-03-27,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Rajasthan Royals,Rajasthan Royals,field,174,4,192,10,Rajasthan Royals,Royal Challengers Bengaluru,wickets,3
+684,2019,2019-04-09,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Delhi Capitals,Royal Challengers Bengaluru,field,156,3,160,2,Royal Challengers Bengaluru,Delhi Capitals,wickets,3
+685,2019,2019-04-15,Delhi,Arun Jaitley Stadium,Delhi Capitals,Rajasthan Royals,Delhi Capitals,field,155,2,190,7,Delhi Capitals,Rajasthan Royals,wickets,3
+686,2019,2019-03-15,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Punjab Kings,Rajasthan Royals,field,95,3,178,2,Rajasthan Royals,Punjab Kings,wickets,8
+687,2019,2019-05-24,Mumbai,M. Chinnaswamy Stadium,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,208,6,154,9,Sunrisers Hyderabad,Rajasthan Royals,wickets,3
+688,2019,2019-04-01,Mohali,Wankhede Stadium,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,field,168,2,147,4,Sunrisers Hyderabad,Delhi Capitals,runs,21
+689,2019,2019-05-21,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Punjab Kings,Royal Challengers Bengaluru,bat,190,3,148,7,Royal Challengers Bengaluru,Punjab Kings,runs,42
+690,2019,2019-03-18,Kolkata,Eden Gardens,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,bat,185,6,171,5,Kolkata Knight Riders,Punjab Kings,runs,14
+691,2019,2019-05-20,Mohali,"PCA Stadium, Mohali",Punjab Kings,Rajasthan Royals,Punjab Kings,bat,176,8,175,5,Rajasthan Royals,Punjab Kings,wickets,6
+692,2019,2019-05-28,Kolkata,Eden Gardens,Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders,bat,182,7,176,8,Delhi Capitals,Kolkata Knight Riders,runs,6
+693,2019,2019-04-28,Kolkata,Eden Gardens,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,field,177,6,169,7,Chennai Super Kings,Kolkata Knight Riders,wickets,5
+694,2019,2019-03-26,Mumbai,Wankhede Stadium,Mumbai Indians,Royal Challengers Bengaluru,Mumbai Indians,field,140,9,164,8,Mumbai Indians,Royal Challengers Bengaluru,wickets,5
+695,2019,2019-03-07,Delhi,Arun Jaitley Stadium,Delhi Capitals,Mumbai Indians,Mumbai Indians,bat,124,8,128,4,Mumbai Indians,Delhi Capitals,runs,4
+696,2019,2019-04-21,Kolkata,Eden Gardens,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,bat,153,8,147,3,Kolkata Knight Riders,Rajasthan Royals,runs,6
+697,2019,2019-04-10,Kolkata,Sawai Mansingh Stadium,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,165,4,173,5,Kolkata Knight Riders,Punjab Kings,runs,8
+698,2019,2019-05-15,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,bat,165,6,142,6,Mumbai Indians,Chennai Super Kings,wickets,9
+699,2019,2019-04-06,Mumbai,Wankhede Stadium,Mumbai Indians,Rajasthan Royals,Mumbai Indians,field,161,6,161,9,Mumbai Indians,Rajasthan Royals,runs,23
+700,2019,2019-05-24,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,bat,129,6,104,9,Rajasthan Royals,Mumbai Indians,runs,25
+701,2019,2019-04-17,Kolkata,Eden Gardens,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,146,6,184,9,Sunrisers Hyderabad,Kolkata Knight Riders,runs,38
+702,2019,2019-04-15,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,field,155,4,183,2,Sunrisers Hyderabad,Punjab Kings,runs,28
+703,2019,2019-04-10,Mohali,M. Chinnaswamy Stadium,Mumbai Indians,Delhi Capitals,Mumbai Indians,bat,131,8,119,7,Mumbai Indians,Delhi Capitals,runs,12
+704,2019,2019-05-11,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,field,141,4,166,3,Sunrisers Hyderabad,Rajasthan Royals,runs,25
+705,2019,2019-03-05,Delhi,Rajiv Gandhi Intl. Stadium,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,field,146,7,167,3,Kolkata Knight Riders,Delhi Capitals,wickets,3
+706,2019,2019-03-07,Mohali,"PCA Stadium, Mohali",Punjab Kings,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,98,8,164,7,Royal Challengers Bengaluru,Punjab Kings,runs,66
+707,2019,2019-04-15,Mohali,"PCA Stadium, Mohali",Punjab Kings,Chennai Super Kings,Punjab Kings,field,124,10,150,10,Chennai Super Kings,Punjab Kings,runs,26
+708,2019,2019-04-20,Kolkata,Holkar Cricket Stadium,Chennai Super Kings,Royal Challengers Bengaluru,Chennai Super Kings,field,138,6,182,7,Chennai Super Kings,Royal Challengers Bengaluru,runs,44
+709,2019,2019-03-28,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Kolkata Knight Riders,Kolkata Knight Riders,field,170,2,160,3,Royal Challengers Bengaluru,Kolkata Knight Riders,runs,10
+710,2019,2019-04-23,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,field,148,5,173,4,Sunrisers Hyderabad,Mumbai Indians,runs,25
+711,2019,2019-03-04,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,bat,124,9,99,8,Chennai Super Kings,Delhi Capitals,runs,25
+712,2019,2019-04-22,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,bat,153,6,163,2,Chennai Super Kings,Rajasthan Royals,runs,10
+713,2019,2019-05-12,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Royal Challengers Bengaluru,Rajasthan Royals,field,121,5,151,5,Royal Challengers Bengaluru,Rajasthan Royals,runs,30
+714,2019,2019-05-25,Kolkata,Eden Gardens,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,bat,157,6,163,7,Mumbai Indians,Kolkata Knight Riders,wickets,3
+715,2019,2019-05-07,Mumbai,Wankhede Stadium,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,field,184,3,146,3,Mumbai Indians,Kolkata Knight Riders,runs,38
+716,2019,2019-03-17,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,141,10,135,2,Royal Challengers Bengaluru,Sunrisers Hyderabad,runs,6
+717,2019,2019-04-07,Mohali,Wankhede Stadium,Punjab Kings,Chennai Super Kings,Punjab Kings,field,145,3,187,4,Chennai Super Kings,Punjab Kings,wickets,7
+718,2019,2019-05-05,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Rajasthan Royals,Rajasthan Royals,field,183,7,156,3,Royal Challengers Bengaluru,Rajasthan Royals,wickets,2
+719,2019,2019-04-16,Mohali,"PCA Stadium, Mohali",Punjab Kings,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,163,10,203,2,Royal Challengers Bengaluru,Punjab Kings,runs,40
+720,2019,2019-05-14,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,field,196,6,180,9,Chennai Super Kings,Rajasthan Royals,runs,16
+721,2020,2020-04-20,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Punjab Kings,Royal Challengers Bengaluru,bat,173,9,157,2,Royal Challengers Bengaluru,Punjab Kings,runs,16
+722,2020,2020-03-10,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,field,109,3,133,3,Chennai Super Kings,Rajasthan Royals,wickets,8
+723,2020,2020-03-14,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Mumbai Indians,Mumbai Indians,bat,128,10,134,7,Chennai Super Kings,Mumbai Indians,runs,6
+724,2020,2020-03-06,Jaipur,Holkar Cricket Stadium,Chennai Super Kings,Royal Challengers Bengaluru,Royal Challengers Bengaluru,bat,191,8,155,9,Chennai Super Kings,Royal Challengers Bengaluru,wickets,1
+725,2020,2020-04-23,Delhi,Arun Jaitley Stadium,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,field,156,4,170,9,Rajasthan Royals,Delhi Capitals,wickets,3
+726,2020,2020-05-28,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,field,158,9,187,10,Chennai Super Kings,Sunrisers Hyderabad,wickets,8
+727,2020,2020-04-02,Mohali,"PCA Stadium, Mohali",Punjab Kings,Chennai Super Kings,Punjab Kings,bat,186,9,195,8,Chennai Super Kings,Punjab Kings,wickets,5
+728,2020,2020-05-11,Mumbai,Wankhede Stadium,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,bat,173,7,140,7,Mumbai Indians,Kolkata Knight Riders,runs,33
+729,2020,2020-05-08,Delhi,Arun Jaitley Stadium,Delhi Capitals,Punjab Kings,Punjab Kings,field,188,7,129,8,Delhi Capitals,Punjab Kings,wickets,1
+730,2020,2020-04-06,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Chennai Super Kings,Chennai Super Kings,field,145,3,174,6,Chennai Super Kings,Royal Challengers Bengaluru,runs,29
+731,2020,2020-03-23,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,145,8,128,10,Chennai Super Kings,Kolkata Knight Riders,wickets,5
+732,2020,2020-04-04,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,bat,165,8,137,8,Punjab Kings,Sunrisers Hyderabad,wickets,2
+733,2020,2020-04-07,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Delhi Capitals,Royal Challengers Bengaluru,bat,131,7,114,4,Royal Challengers Bengaluru,Delhi Capitals,wickets,6
+734,2020,2020-03-10,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Rajasthan Royals,Royal Challengers Bengaluru,bat,159,10,138,5,Rajasthan Royals,Royal Challengers Bengaluru,wickets,5
+735,2020,2020-05-26,Bengaluru,Sawai Mansingh Stadium,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,field,106,3,182,7,Sunrisers Hyderabad,Delhi Capitals,wickets,2
+736,2020,2020-05-18,Mohali,"PCA Stadium, Mohali",Punjab Kings,Rajasthan Royals,Rajasthan Royals,field,164,3,154,6,Punjab Kings,Rajasthan Royals,wickets,7
+737,2020,2020-03-21,Kolkata,Eden Gardens,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,field,209,10,164,9,Kolkata Knight Riders,Sunrisers Hyderabad,runs,45
+738,2020,2020-05-28,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Punjab Kings,Chennai Super Kings,bat,180,5,175,9,Chennai Super Kings,Punjab Kings,wickets,9
+739,2020,2020-04-15,Kolkata,Eden Gardens,Kolkata Knight Riders,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,159,2,164,10,Royal Challengers Bengaluru,Kolkata Knight Riders,runs,5
+740,2020,2020-03-21,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,bat,167,6,194,8,Rajasthan Royals,Sunrisers Hyderabad,wickets,6
+741,2020,2020-04-08,Mumbai,Wankhede Stadium,Mumbai Indians,Punjab Kings,Punjab Kings,bat,130,6,186,4,Mumbai Indians,Punjab Kings,wickets,4
+742,2020,2020-04-14,Kolkata,Eden Gardens,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,field,165,6,168,9,Kolkata Knight Riders,Chennai Super Kings,wickets,9
+743,2020,2020-04-26,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,field,139,6,114,4,Sunrisers Hyderabad,Mumbai Indians,runs,25
+744,2020,2020-03-28,Delhi,Arun Jaitley Stadium,Delhi Capitals,Royal Challengers Bengaluru,Delhi Capitals,bat,162,2,123,9,Royal Challengers Bengaluru,Delhi Capitals,runs,39
+745,2020,2020-03-04,Delhi,Dr. DY Patil Sports Academy,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,field,135,7,149,3,Mumbai Indians,Kolkata Knight Riders,wickets,3
+746,2020,2020-03-20,Mohali,"PCA Stadium, Mohali",Punjab Kings,Sunrisers Hyderabad,Punjab Kings,field,138,10,165,6,Sunrisers Hyderabad,Punjab Kings,wickets,2
+747,2020,2020-03-04,Delhi,Arun Jaitley Stadium,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,field,160,8,145,5,Chennai Super Kings,Delhi Capitals,wickets,4
+748,2020,2020-04-23,Delhi,Arun Jaitley Stadium,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,bat,153,6,156,2,Kolkata Knight Riders,Delhi Capitals,wickets,9
+749,2020,2020-05-12,Jaipur,Dr. DY Patil Sports Academy,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,field,173,6,191,4,Rajasthan Royals,Kolkata Knight Riders,wickets,8
+750,2020,2020-04-18,Mohali,"PCA Stadium, Mohali",Punjab Kings,Royal Challengers Bengaluru,Punjab Kings,bat,175,2,185,2,Royal Challengers Bengaluru,Punjab Kings,runs,10
+751,2020,2020-04-13,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Delhi Capitals,Delhi Capitals,field,139,3,178,10,Delhi Capitals,Rajasthan Royals,runs,39
+752,2020,2020-03-10,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Punjab Kings,Punjab Kings,bat,129,6,159,6,Punjab Kings,Rajasthan Royals,runs,30
+753,2020,2020-04-28,Mumbai,Wankhede Stadium,Mumbai Indians,Rajasthan Royals,Mumbai Indians,field,151,7,172,8,Rajasthan Royals,Mumbai Indians,runs,21
+754,2020,2020-03-23,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,205,8,146,7,Royal Challengers Bengaluru,Sunrisers Hyderabad,wickets,2
+755,2020,2020-03-21,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,bat,165,10,145,7,Sunrisers Hyderabad,Kolkata Knight Riders,wickets,1
+756,2020,2020-05-10,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Royal Challengers Bengaluru,Royal Challengers Bengaluru,bat,160,4,209,2,Royal Challengers Bengaluru,Rajasthan Royals,wickets,4
+757,2020,2020-05-22,Mohali,"PCA Stadium, Mohali",Punjab Kings,Mumbai Indians,Punjab Kings,bat,183,5,146,10,Punjab Kings,Mumbai Indians,runs,37
+758,2020,2020-05-19,Delhi,Arun Jaitley Stadium,Delhi Capitals,Mumbai Indians,Mumbai Indians,field,116,4,193,6,Mumbai Indians,Delhi Capitals,runs,77
+759,2020,2020-04-13,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Mumbai Indians,Mumbai Indians,bat,132,8,160,7,Royal Challengers Bengaluru,Mumbai Indians,runs,28
+760,2020,2020-04-07,Bengaluru,Eden Gardens,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,bat,155,10,172,5,Kolkata Knight Riders,Rajasthan Royals,runs,17
+761,2020,2020-03-12,Kolkata,Eden Gardens,Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders,field,167,8,166,6,Kolkata Knight Riders,Delhi Capitals,runs,1
+762,2020,2020-03-08,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,bat,209,10,130,8,Sunrisers Hyderabad,Chennai Super Kings,wickets,8
+763,2020,2020-03-14,Mumbai,Wankhede Stadium,Mumbai Indians,Delhi Capitals,Mumbai Indians,bat,168,6,160,6,Mumbai Indians,Delhi Capitals,wickets,7
+764,2020,2020-04-26,Bengaluru,Eden Gardens,Punjab Kings,Delhi Capitals,Delhi Capitals,bat,160,5,174,8,Delhi Capitals,Punjab Kings,runs,14
+765,2020,2020-04-19,Mohali,"PCA Stadium, Mohali",Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,163,5,132,9,Kolkata Knight Riders,Punjab Kings,runs,31
+766,2020,2020-05-07,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,field,180,9,131,4,Sunrisers Hyderabad,Delhi Capitals,wickets,7
+767,2020,2020-05-02,Mumbai,Wankhede Stadium,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,field,170,6,133,3,Chennai Super Kings,Mumbai Indians,runs,37
+768,2020,2020-05-13,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,field,146,2,158,2,Mumbai Indians,Rajasthan Royals,wickets,9
+769,2020,2020-05-06,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,bat,155,4,178,10,Chennai Super Kings,Rajasthan Royals,runs,23
+770,2020,2020-04-23,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Royal Challengers Bengaluru,Royal Challengers Bengaluru,bat,108,9,137,4,Royal Challengers Bengaluru,Sunrisers Hyderabad,runs,29
+771,2020,2020-05-12,Kolkata,Eden Gardens,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,bat,175,2,164,4,Kolkata Knight Riders,Punjab Kings,wickets,5
+772,2020,2020-03-18,Delhi,BRSABV Ekana Stadium,Mumbai Indians,Royal Challengers Bengaluru,Royal Challengers Bengaluru,bat,158,8,155,4,Mumbai Indians,Royal Challengers Bengaluru,wickets,8
+773,2020,2020-03-16,Hyderabad,Rajiv Gandhi Intl. Stadium,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,field,167,2,147,5,Mumbai Indians,Sunrisers Hyderabad,runs,20
+774,2020,2020-05-18,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Kolkata Knight Riders,Kolkata Knight Riders,bat,156,9,181,2,Royal Challengers Bengaluru,Kolkata Knight Riders,wickets,6
+775,2020,2020-03-28,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,135,4,124,3,Rajasthan Royals,Sunrisers Hyderabad,wickets,2
+776,2020,2020-05-25,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,field,182,6,123,5,Chennai Super Kings,Delhi Capitals,runs,59
+777,2020,2020-04-01,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,field,173,5,125,9,Chennai Super Kings,Sunrisers Hyderabad,runs,48
+778,2020,2020-03-03,Mohali,"PCA Stadium, Mohali",Punjab Kings,Rajasthan Royals,Punjab Kings,field,176,3,138,7,Punjab Kings,Rajasthan Royals,runs,38
+779,2020,2020-05-20,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,bat,160,6,131,2,Sunrisers Hyderabad,Punjab Kings,wickets,1
+780,2020,2020-05-03,Kolkata,Dr. DY Patil Sports Academy,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,bat,156,6,175,7,Rajasthan Royals,Chennai Super Kings,runs,19
+781,2021,2021-05-02,Delhi,Wankhede Stadium,Mumbai Indians,Royal Challengers Bengaluru,Mumbai Indians,field,151,6,196,5,Royal Challengers Bengaluru,Mumbai Indians,wickets,5
+782,2021,2021-04-22,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Chennai Super Kings,Royal Challengers Bengaluru,field,116,8,133,8,Chennai Super Kings,Royal Challengers Bengaluru,runs,17
+783,2021,2021-03-24,Mohali,"PCA Stadium, Mohali",Punjab Kings,Chennai Super Kings,Chennai Super Kings,field,152,3,137,10,Chennai Super Kings,Punjab Kings,runs,15
+784,2021,2021-04-23,Kolkata,Eden Gardens,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,field,80,8,107,2,Mumbai Indians,Kolkata Knight Riders,runs,27
+785,2021,2021-03-06,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Sunrisers Hyderabad,Sunrisers Hyderabad,field,154,9,181,6,Sunrisers Hyderabad,Royal Challengers Bengaluru,wickets,3
+786,2021,2021-03-13,Kolkata,Eden Gardens,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,field,179,3,186,8,Delhi Capitals,Kolkata Knight Riders,runs,7
+787,2021,2021-05-27,Mohali,"PCA Stadium, Mohali",Punjab Kings,Royal Challengers Bengaluru,Punjab Kings,bat,167,9,183,8,Royal Challengers Bengaluru,Punjab Kings,wickets,5
+788,2021,2021-03-27,Jaipur,Dr. DY Patil Sports Academy,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,158,4,153,2,Rajasthan Royals,Sunrisers Hyderabad,runs,5
+789,2021,2021-05-08,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,bat,180,5,103,9,Chennai Super Kings,Rajasthan Royals,runs,77
+790,2021,2021-03-04,Kolkata,Eden Gardens,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,bat,141,9,136,4,Kolkata Knight Riders,Rajasthan Royals,wickets,7
+791,2021,2021-04-19,Mumbai,Wankhede Stadium,Mumbai Indians,Chennai Super Kings,Mumbai Indians,bat,191,9,178,9,Chennai Super Kings,Mumbai Indians,wickets,1
+792,2021,2021-03-21,Mohali,"PCA Stadium, Mohali",Punjab Kings,Delhi Capitals,Delhi Capitals,field,127,8,145,2,Delhi Capitals,Punjab Kings,wickets,1
+793,2021,2021-04-13,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Royal Challengers Bengaluru,Royal Challengers Bengaluru,bat,172,9,183,10,Royal Challengers Bengaluru,Rajasthan Royals,wickets,1
+794,2021,2021-04-19,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Royal Challengers Bengaluru,Royal Challengers Bengaluru,bat,154,2,182,10,Sunrisers Hyderabad,Royal Challengers Bengaluru,runs,28
+795,2021,2021-04-20,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,field,122,8,197,9,Sunrisers Hyderabad,Rajasthan Royals,runs,75
+796,2021,2021-04-08,Hyderabad,Dr. DY Patil Sports Academy,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,field,166,6,142,5,Delhi Capitals,Rajasthan Royals,wickets,6
+797,2021,2021-04-27,Delhi,Arun Jaitley Stadium,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,field,175,9,147,4,Kolkata Knight Riders,Delhi Capitals,wickets,7
+798,2021,2021-05-16,Mohali,Rajiv Gandhi Intl. Stadium,Chennai Super Kings,Punjab Kings,Punjab Kings,field,179,4,126,5,Chennai Super Kings,Punjab Kings,wickets,2
+799,2021,2021-04-08,Mumbai,Wankhede Stadium,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,bat,186,9,177,3,Mumbai Indians,Kolkata Knight Riders,wickets,8
+800,2021,2021-03-27,Delhi,Arun Jaitley Stadium,Delhi Capitals,Punjab Kings,Delhi Capitals,bat,208,7,228,6,Punjab Kings,Delhi Capitals,wickets,3
+801,2021,2021-05-08,Mohali,"PCA Stadium, Mohali",Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,field,181,7,188,8,Kolkata Knight Riders,Sunrisers Hyderabad,runs,7
+802,2021,2021-04-05,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Rajasthan Royals,Royal Challengers Bengaluru,field,170,7,170,7,Royal Challengers Bengaluru,Rajasthan Royals,runs,40
+803,2021,2021-03-26,Mohali,"PCA Stadium, Mohali",Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,field,125,9,155,9,Kolkata Knight Riders,Rajasthan Royals,runs,30
+804,2021,2021-03-21,Kolkata,Eden Gardens,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,field,135,2,152,10,Kolkata Knight Riders,Punjab Kings,runs,17
+805,2021,2021-04-24,Mumbai,Wankhede Stadium,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,bat,188,4,180,6,Mumbai Indians,Sunrisers Hyderabad,wickets,9
+806,2021,2021-03-08,Mohali,M. Chinnaswamy Stadium,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,164,3,174,5,Kolkata Knight Riders,Chennai Super Kings,wickets,7
+807,2021,2021-04-12,Delhi,Arun Jaitley Stadium,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,174,10,148,4,Delhi Capitals,Sunrisers Hyderabad,runs,26
+808,2021,2021-03-26,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Delhi Capitals,Delhi Capitals,field,158,5,136,4,Royal Challengers Bengaluru,Delhi Capitals,wickets,4
+809,2021,2021-04-05,Mohali,"PCA Stadium, Mohali",Punjab Kings,Rajasthan Royals,Rajasthan Royals,field,163,10,170,7,Rajasthan Royals,Punjab Kings,runs,7
+810,2021,2021-04-02,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,bat,184,7,172,8,Sunrisers Hyderabad,Delhi Capitals,runs,12
+811,2021,2021-04-22,Kolkata,Eden Gardens,Kolkata Knight Riders,Royal Challengers Bengaluru,Kolkata Knight Riders,field,160,4,205,2,Kolkata Knight Riders,Royal Challengers Bengaluru,wickets,7
+812,2021,2021-04-17,Mumbai,Wankhede Stadium,Mumbai Indians,Delhi Capitals,Delhi Capitals,field,175,7,148,7,Mumbai Indians,Delhi Capitals,runs,27
+813,2021,2021-05-13,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,field,153,9,143,5,Chennai Super Kings,Rajasthan Royals,wickets,6
+814,2021,2021-05-18,Mumbai,Wankhede Stadium,Mumbai Indians,Punjab Kings,Punjab Kings,field,154,10,141,7,Mumbai Indians,Punjab Kings,wickets,3
+815,2021,2021-03-01,Delhi,Arun Jaitley Stadium,Delhi Capitals,Royal Challengers Bengaluru,Delhi Capitals,bat,173,10,163,7,Delhi Capitals,Royal Challengers Bengaluru,runs,10
+816,2021,2021-05-02,Mohali,"PCA Stadium, Mohali",Royal Challengers Bengaluru,Kolkata Knight Riders,Kolkata Knight Riders,field,180,6,129,8,Kolkata Knight Riders,Royal Challengers Bengaluru,runs,51
+817,2021,2021-05-04,Mohali,"PCA Stadium, Mohali",Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,166,7,145,3,Kolkata Knight Riders,Punjab Kings,runs,21
+818,2021,2021-04-10,Delhi,Arun Jaitley Stadium,Delhi Capitals,Chennai Super Kings,Delhi Capitals,bat,142,5,130,10,Chennai Super Kings,Delhi Capitals,runs,12
+819,2021,2021-04-17,Delhi,Arun Jaitley Stadium,Delhi Capitals,Mumbai Indians,Delhi Capitals,field,140,10,191,5,Mumbai Indians,Delhi Capitals,runs,51
+820,2021,2021-03-02,Mohali,"PCA Stadium, Mohali",Punjab Kings,Mumbai Indians,Mumbai Indians,field,153,4,122,8,Mumbai Indians,Punjab Kings,wickets,2
+821,2021,2021-04-19,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,field,156,9,155,3,Chennai Super Kings,Delhi Capitals,wickets,9
+822,2021,2021-05-14,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Delhi Capitals,Delhi Capitals,field,168,9,171,8,Delhi Capitals,Rajasthan Royals,wickets,8
+823,2021,2021-05-17,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,field,171,9,138,9,Sunrisers Hyderabad,Punjab Kings,runs,33
+824,2021,2021-05-28,Bengaluru,Holkar Cricket Stadium,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,155,4,131,10,Mumbai Indians,Rajasthan Royals,wickets,2
+825,2021,2021-03-12,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,bat,153,6,123,2,Mumbai Indians,Sunrisers Hyderabad,runs,30
+826,2021,2021-03-26,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Mumbai Indians,Mumbai Indians,field,165,9,143,2,Chennai Super Kings,Mumbai Indians,runs,22
+827,2021,2021-03-27,Mohali,"PCA Stadium, Mohali",Punjab Kings,Sunrisers Hyderabad,Punjab Kings,bat,198,6,146,6,Sunrisers Hyderabad,Punjab Kings,runs,52
+828,2021,2021-04-16,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Punjab Kings,Rajasthan Royals,field,139,7,124,3,Rajasthan Royals,Punjab Kings,runs,15
+829,2021,2021-03-17,Kolkata,Eden Gardens,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,field,146,8,145,9,Chennai Super Kings,Kolkata Knight Riders,runs,1
+830,2021,2021-05-22,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Mumbai Indians,Mumbai Indians,field,144,4,137,7,Mumbai Indians,Rajasthan Royals,runs,7
+831,2021,2021-05-15,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,166,7,153,10,Chennai Super Kings,Royal Challengers Bengaluru,runs,13
+832,2021,2021-05-18,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,bat,152,2,154,6,Chennai Super Kings,Sunrisers Hyderabad,runs,2
+833,2021,2021-03-04,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Mumbai Indians,Royal Challengers Bengaluru,field,187,10,197,5,Mumbai Indians,Royal Challengers Bengaluru,wickets,9
+834,2021,2021-05-27,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,bat,182,6,134,5,Sunrisers Hyderabad,Chennai Super Kings,runs,48
+835,2021,2021-03-14,Chennai,Wankhede Stadium,Royal Challengers Bengaluru,Punjab Kings,Punjab Kings,field,130,9,128,2,Royal Challengers Bengaluru,Punjab Kings,wickets,7
+836,2021,2021-05-06,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,bat,165,3,187,3,Kolkata Knight Riders,Sunrisers Hyderabad,runs,22
+837,2021,2021-05-06,Delhi,Arun Jaitley Stadium,Delhi Capitals,Royal Challengers Bengaluru,Delhi Capitals,field,166,3,160,4,Delhi Capitals,Royal Challengers Bengaluru,wickets,7
+838,2021,2021-04-05,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Mumbai Indians,Mumbai Indians,field,188,2,185,6,Mumbai Indians,Rajasthan Royals,wickets,2
+839,2021,2021-03-25,Delhi,Arun Jaitley Stadium,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,field,165,3,154,2,Delhi Capitals,Rajasthan Royals,runs,11
+840,2021,2021-04-02,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Mumbai Indians,Royal Challengers Bengaluru,bat,177,10,158,8,Mumbai Indians,Royal Challengers Bengaluru,runs,19
+841,2022,2022-05-01,Mohali,"PCA Stadium, Mohali",Punjab Kings,Mumbai Indians,Mumbai Indians,bat,149,10,201,3,Mumbai Indians,Punjab Kings,runs,52
+842,2022,2022-05-01,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Gujarat Titans,Sunrisers Hyderabad,bat,203,8,190,7,Gujarat Titans,Sunrisers Hyderabad,wickets,3
+843,2022,2022-05-01,Lucknow,BRSABV Ekana Stadium,Lucknow Super Giants,Delhi Capitals,Delhi Capitals,field,182,9,138,2,Delhi Capitals,Lucknow Super Giants,runs,44
+844,2022,2022-04-12,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Delhi Capitals,Delhi Capitals,bat,154,6,171,5,Rajasthan Royals,Delhi Capitals,runs,17
+845,2022,2022-05-13,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Mumbai Indians,Mumbai Indians,field,149,5,140,2,Mumbai Indians,Chennai Super Kings,runs,9
+846,2022,2022-05-24,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Royal Challengers Bengaluru,Royal Challengers Bengaluru,bat,144,9,163,4,Chennai Super Kings,Royal Challengers Bengaluru,runs,19
+847,2022,2022-04-19,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Delhi Capitals,Gujarat Titans,field,181,4,200,3,Gujarat Titans,Delhi Capitals,runs,19
+848,2022,2022-04-01,Mohali,"PCA Stadium, Mohali",Gujarat Titans,Kolkata Knight Riders,Kolkata Knight Riders,bat,170,2,175,10,Gujarat Titans,Kolkata Knight Riders,wickets,9
+849,2022,2022-05-17,Mumbai,Rajiv Gandhi Intl. Stadium,Delhi Capitals,Mumbai Indians,Mumbai Indians,field,134,8,164,6,Mumbai Indians,Delhi Capitals,runs,30
+850,2022,2022-04-14,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,184,2,179,5,Rajasthan Royals,Royal Challengers Bengaluru,runs,5
+851,2022,2022-05-26,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Mumbai Indians,Mumbai Indians,field,160,5,146,7,Rajasthan Royals,Mumbai Indians,runs,14
+852,2022,2022-03-11,Mohali,"PCA Stadium, Mohali",Punjab Kings,Gujarat Titans,Punjab Kings,field,174,3,188,5,Gujarat Titans,Punjab Kings,runs,14
+853,2022,2022-03-04,Delhi,Arun Jaitley Stadium,Delhi Capitals,Royal Challengers Bengaluru,Delhi Capitals,bat,182,8,154,2,Delhi Capitals,Royal Challengers Bengaluru,wickets,5
+854,2022,2022-03-25,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Gujarat Titans,Gujarat Titans,field,159,7,191,10,Gujarat Titans,Royal Challengers Bengaluru,runs,32
+855,2022,2022-03-02,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Lucknow Super Giants,Lucknow Super Giants,field,183,9,137,3,Lucknow Super Giants,Gujarat Titans,runs,46
+856,2022,2022-04-20,Mumbai,Wankhede Stadium,Mumbai Indians,Gujarat Titans,Mumbai Indians,field,143,2,208,9,Mumbai Indians,Gujarat Titans,runs,65
+857,2022,2022-04-28,Mohali,"PCA Stadium, Mohali",Punjab Kings,Chennai Super Kings,Punjab Kings,field,120,2,154,10,Punjab Kings,Chennai Super Kings,runs,34
+858,2022,2022-04-13,Kolkata,Eden Gardens,Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders,bat,165,8,117,5,Kolkata Knight Riders,Delhi Capitals,runs,48
+859,2022,2022-04-17,Delhi,Arun Jaitley Stadium,Delhi Capitals,Punjab Kings,Punjab Kings,bat,159,3,182,7,Punjab Kings,Delhi Capitals,runs,23
+860,2022,2022-05-17,Kolkata,Eden Gardens,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,bat,154,3,153,5,Kolkata Knight Riders,Sunrisers Hyderabad,runs,1
+861,2022,2022-03-02,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,field,149,9,149,4,Kolkata Knight Riders,Sunrisers Hyderabad,runs,13
+862,2022,2022-03-16,Mumbai,Wankhede Stadium,Mumbai Indians,Delhi Capitals,Delhi Capitals,bat,167,7,182,6,Mumbai Indians,Delhi Capitals,runs,15
+863,2022,2022-03-17,Mohali,"PCA Stadium, Mohali",Punjab Kings,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,149,10,148,4,Punjab Kings,Royal Challengers Bengaluru,runs,1
+864,2022,2022-04-07,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Sunrisers Hyderabad,Gujarat Titans,bat,141,5,134,5,Gujarat Titans,Sunrisers Hyderabad,runs,7
+865,2022,2022-04-06,Kolkata,Eden Gardens,Kolkata Knight Riders,Gujarat Titans,Gujarat Titans,field,117,7,171,7,Gujarat Titans,Kolkata Knight Riders,wickets,7
+866,2022,2022-04-20,Delhi,Arun Jaitley Stadium,Delhi Capitals,Chennai Super Kings,Delhi Capitals,field,172,2,175,5,Chennai Super Kings,Delhi Capitals,runs,3
+867,2022,2022-04-06,Lucknow,BRSABV Ekana Stadium,Lucknow Super Giants,Chennai Super Kings,Chennai Super Kings,bat,130,7,139,8,Chennai Super Kings,Lucknow Super Giants,runs,9
+868,2022,2022-05-04,Delhi,Arun Jaitley Stadium,Delhi Capitals,Gujarat Titans,Delhi Capitals,field,141,3,159,7,Delhi Capitals,Gujarat Titans,runs,18
+869,2022,2022-03-07,Kolkata,Eden Gardens,Kolkata Knight Riders,Lucknow Super Giants,Lucknow Super Giants,field,134,7,115,2,Kolkata Knight Riders,Lucknow Super Giants,runs,19
+870,2022,2022-03-07,Lucknow,BRSABV Ekana Stadium,Lucknow Super Giants,Gujarat Titans,Lucknow Super Giants,field,170,4,185,7,Gujarat Titans,Lucknow Super Giants,runs,15
+871,2022,2022-04-07,Mohali,"PCA Stadium, Mohali",Punjab Kings,Lucknow Super Giants,Lucknow Super Giants,field,156,2,194,4,Lucknow Super Giants,Punjab Kings,wickets,2
+872,2022,2022-03-05,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Mumbai Indians,Royal Challengers Bengaluru,field,139,7,175,4,Mumbai Indians,Royal Challengers Bengaluru,wickets,2
+873,2022,2022-03-25,Bengaluru,M. Chinnaswamy Stadium,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,bat,142,7,176,7,Chennai Super Kings,Kolkata Knight Riders,wickets,4
+874,2022,2022-03-21,Mumbai,Wankhede Stadium,Mumbai Indians,Royal Challengers Bengaluru,Mumbai Indians,bat,186,6,180,4,Mumbai Indians,Royal Challengers Bengaluru,wickets,4
+875,2022,2022-04-26,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Delhi Capitals,Royal Challengers Bengaluru,field,139,9,158,5,Delhi Capitals,Royal Challengers Bengaluru,runs,19
+876,2022,2022-05-15,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Royal Challengers Bengaluru,Sunrisers Hyderabad,field,153,8,160,10,Sunrisers Hyderabad,Royal Challengers Bengaluru,wickets,8
+877,2022,2022-05-13,Delhi,Arun Jaitley Stadium,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,field,133,9,173,9,Rajasthan Royals,Delhi Capitals,wickets,5
+878,2022,2022-04-07,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Lucknow Super Giants,Chennai Super Kings,bat,134,5,105,9,Chennai Super Kings,Lucknow Super Giants,runs,29
+879,2022,2022-03-25,Delhi,Arun Jaitley Stadium,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,bat,137,7,167,6,Kolkata Knight Riders,Delhi Capitals,runs,30
+880,2022,2022-05-11,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,field,130,5,118,2,Mumbai Indians,Sunrisers Hyderabad,wickets,9
+881,2022,2022-04-01,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Delhi Capitals,Delhi Capitals,field,188,7,183,9,Chennai Super Kings,Delhi Capitals,wickets,5
+882,2022,2022-05-18,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Punjab Kings,Chennai Super Kings,bat,107,7,104,3,Chennai Super Kings,Punjab Kings,wickets,9
+883,2022,2022-04-02,Mohali,"PCA Stadium, Mohali",Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,177,3,208,3,Sunrisers Hyderabad,Punjab Kings,runs,31
+884,2022,2022-03-23,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,bat,165,7,144,6,Sunrisers Hyderabad,Punjab Kings,wickets,5
+885,2022,2022-04-10,Lucknow,BRSABV Ekana Stadium,Lucknow Super Giants,Mumbai Indians,Lucknow Super Giants,bat,174,10,142,6,Mumbai Indians,Lucknow Super Giants,runs,32
+886,2022,2022-04-08,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Gujarat Titans,Gujarat Titans,bat,154,2,183,9,Gujarat Titans,Chennai Super Kings,runs,29
+887,2022,2022-03-11,Lucknow,BRSABV Ekana Stadium,Lucknow Super Giants,Rajasthan Royals,Lucknow Super Giants,bat,105,10,88,9,Lucknow Super Giants,Rajasthan Royals,wickets,6
+888,2022,2022-05-01,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,135,8,222,5,Sunrisers Hyderabad,Royal Challengers Bengaluru,wickets,8
+889,2022,2022-03-14,Delhi,Arun Jaitley Stadium,Delhi Capitals,Lucknow Super Giants,Delhi Capitals,field,178,2,140,9,Delhi Capitals,Lucknow Super Giants,wickets,6
+890,2022,2022-05-26,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,bat,148,10,171,6,Kolkata Knight Riders,Rajasthan Royals,wickets,1
+891,2022,2022-04-03,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,field,167,7,172,8,Sunrisers Hyderabad,Delhi Capitals,wickets,4
+892,2022,2022-03-04,Mohali,"PCA Stadium, Mohali",Punjab Kings,Kolkata Knight Riders,Punjab Kings,field,146,7,189,9,Kolkata Knight Riders,Punjab Kings,wickets,2
+893,2022,2022-03-03,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Gujarat Titans,Rajasthan Royals,field,153,9,172,2,Rajasthan Royals,Gujarat Titans,runs,19
+894,2022,2022-04-17,Delhi,Sawai Mansingh Stadium,Lucknow Super Giants,Punjab Kings,Lucknow Super Giants,field,158,10,147,3,Lucknow Super Giants,Punjab Kings,wickets,1
+895,2022,2022-03-05,Mumbai,Wankhede Stadium,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,field,158,8,180,8,Chennai Super Kings,Mumbai Indians,runs,22
+896,2022,2022-03-10,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,151,8,164,5,Rajasthan Royals,Sunrisers Hyderabad,runs,13
+897,2022,2022-03-01,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,158,6,139,5,Chennai Super Kings,Sunrisers Hyderabad,wickets,5
+898,2022,2022-04-15,Chennai,Wankhede Stadium,Royal Challengers Bengaluru,Kolkata Knight Riders,Kolkata Knight Riders,field,123,5,173,10,Kolkata Knight Riders,Royal Challengers Bengaluru,wickets,8
+899,2022,2022-05-27,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Lucknow Super Giants,Royal Challengers Bengaluru,bat,137,9,127,7,Royal Challengers Bengaluru,Lucknow Super Giants,wickets,7
+900,2022,2022-05-06,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,bat,151,4,111,8,Chennai Super Kings,Rajasthan Royals,wickets,7
+901,2022,2022-04-21,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,field,181,2,193,5,Rajasthan Royals,Sunrisers Hyderabad,runs,12
+902,2022,2022-03-12,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Mumbai Indians,Gujarat Titans,bat,179,5,134,9,Mumbai Indians,Gujarat Titans,wickets,9
+903,2022,2022-04-07,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Punjab Kings,Royal Challengers Bengaluru,field,193,7,170,8,Royal Challengers Bengaluru,Punjab Kings,wickets,3
+904,2022,2022-03-13,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Chennai Super Kings,Chennai Super Kings,bat,192,9,175,8,Royal Challengers Bengaluru,Chennai Super Kings,wickets,7
+905,2022,2022-04-03,Lucknow,BRSABV Ekana Stadium,Lucknow Super Giants,Kolkata Knight Riders,Kolkata Knight Riders,field,181,4,173,7,Lucknow Super Giants,Kolkata Knight Riders,wickets,8
+906,2022,2022-03-06,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,field,141,9,174,4,Chennai Super Kings,Kolkata Knight Riders,wickets,5
+907,2022,2022-03-22,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,field,171,3,149,10,Chennai Super Kings,Rajasthan Royals,wickets,3
+908,2022,2022-05-02,Delhi,Arun Jaitley Stadium,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,170,7,171,4,Delhi Capitals,Sunrisers Hyderabad,runs,1
+909,2022,2022-04-23,Mohali,"PCA Stadium, Mohali",Mumbai Indians,Rajasthan Royals,Mumbai Indians,field,191,2,176,10,Mumbai Indians,Rajasthan Royals,runs,15
+910,2022,2022-03-12,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Royal Challengers Bengaluru,Gujarat Titans,field,180,2,169,8,Gujarat Titans,Royal Challengers Bengaluru,runs,11
+911,2022,2022-05-22,Chennai,Narendra Modi Stadium,Mumbai Indians,Lucknow Super Giants,Mumbai Indians,field,133,2,162,7,Mumbai Indians,Lucknow Super Giants,runs,29
+912,2022,2022-04-17,Kolkata,Eden Gardens,Kolkata Knight Riders,Royal Challengers Bengaluru,Kolkata Knight Riders,field,145,4,146,4,Kolkata Knight Riders,Royal Challengers Bengaluru,runs,1
+913,2022,2022-03-08,Mumbai,Wankhede Stadium,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,bat,144,5,148,5,Mumbai Indians,Kolkata Knight Riders,wickets,7
+914,2022,2022-04-07,Lucknow,BRSABV Ekana Stadium,Lucknow Super Giants,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,165,8,164,7,Lucknow Super Giants,Royal Challengers Bengaluru,runs,1
+915,2023,2023-03-21,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Delhi Capitals,Gujarat Titans,bat,147,9,146,3,Gujarat Titans,Delhi Capitals,runs,1
+916,2023,2023-05-03,Kolkata,Narendra Modi Stadium,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,field,129,10,175,5,Chennai Super Kings,Kolkata Knight Riders,runs,46
+917,2023,2023-05-08,Mumbai,Wankhede Stadium,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,bat,171,5,187,5,Mumbai Indians,Kolkata Knight Riders,wickets,3
+918,2023,2023-04-13,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,field,149,5,172,6,Rajasthan Royals,Chennai Super Kings,wickets,2
+919,2023,2023-04-14,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Mumbai Indians,Mumbai Indians,bat,127,8,144,4,Mumbai Indians,Rajasthan Royals,wickets,1
+920,2023,2023-04-15,Delhi,Arun Jaitley Stadium,Kolkata Knight Riders,Lucknow Super Giants,Kolkata Knight Riders,field,125,4,172,6,Kolkata Knight Riders,Lucknow Super Giants,wickets,8
+921,2023,2023-03-07,Mumbai,Wankhede Stadium,Mumbai Indians,Lucknow Super Giants,Lucknow Super Giants,bat,185,4,137,9,Mumbai Indians,Lucknow Super Giants,runs,48
+922,2023,2023-04-10,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,157,8,127,8,Gujarat Titans,Royal Challengers Bengaluru,wickets,7
+923,2023,2023-03-25,Lucknow,BRSABV Ekana Stadium,Lucknow Super Giants,Royal Challengers Bengaluru,Lucknow Super Giants,field,174,2,154,3,Lucknow Super Giants,Royal Challengers Bengaluru,wickets,3
+924,2023,2023-05-02,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Sunrisers Hyderabad,Sunrisers Hyderabad,field,181,7,173,10,Sunrisers Hyderabad,Gujarat Titans,wickets,6
+925,2023,2023-04-21,Kolkata,Eden Gardens,Kolkata Knight Riders,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,162,5,148,9,Royal Challengers Bengaluru,Kolkata Knight Riders,runs,14
+926,2023,2023-04-08,Kolkata,Eden Gardens,Kolkata Knight Riders,Gujarat Titans,Kolkata Knight Riders,bat,164,4,157,6,Gujarat Titans,Kolkata Knight Riders,wickets,3
+927,2023,2023-05-07,Delhi,Arun Jaitley Stadium,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,field,174,3,125,8,Delhi Capitals,Sunrisers Hyderabad,wickets,2
+928,2023,2023-05-28,Jaipur,M. Chinnaswamy Stadium,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,field,178,10,161,8,Kolkata Knight Riders,Delhi Capitals,wickets,7
+929,2023,2023-03-06,Delhi,Arun Jaitley Stadium,Delhi Capitals,Gujarat Titans,Gujarat Titans,field,188,6,204,5,Gujarat Titans,Delhi Capitals,wickets,5
+930,2023,2023-05-14,Mohali,"PCA Stadium, Mohali",Punjab Kings,Gujarat Titans,Punjab Kings,field,182,8,170,10,Punjab Kings,Gujarat Titans,wickets,5
+931,2023,2023-05-04,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,203,4,149,5,Rajasthan Royals,Sunrisers Hyderabad,wickets,3
+932,2023,2023-04-28,Mohali,"PCA Stadium, Mohali",Punjab Kings,Chennai Super Kings,Punjab Kings,field,129,2,175,4,Punjab Kings,Chennai Super Kings,runs,46
+933,2023,2023-04-04,Lucknow,BRSABV Ekana Stadium,Lucknow Super Giants,Chennai Super Kings,Lucknow Super Giants,field,154,3,160,6,Chennai Super Kings,Lucknow Super Giants,runs,6
+934,2023,2023-03-02,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,178,9,170,9,Rajasthan Royals,Royal Challengers Bengaluru,runs,8
+935,2023,2023-05-26,Mumbai,Wankhede Stadium,Mumbai Indians,Rajasthan Royals,Mumbai Indians,field,145,2,163,3,Mumbai Indians,Rajasthan Royals,runs,18
+936,2023,2023-04-22,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,field,141,9,192,7,Kolkata Knight Riders,Sunrisers Hyderabad,wickets,6
+937,2023,2023-03-01,Bengaluru,Dr. DY Patil Sports Academy,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,field,165,8,131,2,Punjab Kings,Sunrisers Hyderabad,wickets,6
+938,2023,2023-05-09,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Punjab Kings,Punjab Kings,field,187,4,158,2,Royal Challengers Bengaluru,Punjab Kings,runs,29
+939,2023,2023-03-21,Bengaluru,Arun Jaitley Stadium,Delhi Capitals,Punjab Kings,Punjab Kings,bat,137,9,173,10,Punjab Kings,Delhi Capitals,wickets,4
+940,2023,2023-05-16,Mumbai,Dr. DY Patil Sports Academy,Chennai Super Kings,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,177,7,140,9,Royal Challengers Bengaluru,Chennai Super Kings,runs,37
+941,2023,2023-05-07,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,field,170,9,185,3,Chennai Super Kings,Sunrisers Hyderabad,wickets,5
+942,2023,2023-04-04,Lucknow,BRSABV Ekana Stadium,Lucknow Super Giants,Delhi Capitals,Lucknow Super Giants,bat,199,3,178,6,Lucknow Super Giants,Delhi Capitals,wickets,3
+943,2023,2023-04-23,Lucknow,BRSABV Ekana Stadium,Lucknow Super Giants,Gujarat Titans,Lucknow Super Giants,field,227,4,143,3,Lucknow Super Giants,Gujarat Titans,runs,84
+944,2023,2023-05-04,Mumbai,Wankhede Stadium,Mumbai Indians,Delhi Capitals,Delhi Capitals,field,170,6,134,5,Delhi Capitals,Mumbai Indians,wickets,8
+945,2023,2023-05-11,Mohali,"PCA Stadium, Mohali",Punjab Kings,Mumbai Indians,Mumbai Indians,bat,176,7,168,5,Punjab Kings,Mumbai Indians,runs,8
+946,2023,2023-03-09,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Chennai Super Kings,Chennai Super Kings,field,154,10,156,8,Chennai Super Kings,Gujarat Titans,runs,2
+947,2023,2023-04-13,Delhi,Arun Jaitley Stadium,Delhi Capitals,Chennai Super Kings,Delhi Capitals,bat,147,5,136,3,Delhi Capitals,Chennai Super Kings,wickets,3
+948,2023,2023-04-25,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Gujarat Titans,Rajasthan Royals,field,173,10,140,5,Rajasthan Royals,Gujarat Titans,wickets,7
+949,2023,2023-05-28,Kolkata,Eden Gardens,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,field,164,5,161,3,Kolkata Knight Riders,Mumbai Indians,wickets,1
+950,2023,2023-03-20,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Rajasthan Royals,Gujarat Titans,field,146,6,184,5,Gujarat Titans,Rajasthan Royals,wickets,8
+951,2023,2023-04-28,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Royal Challengers Bengaluru,Sunrisers Hyderabad,field,161,6,171,10,Sunrisers Hyderabad,Royal Challengers Bengaluru,runs,10
+952,2023,2023-04-05,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Lucknow Super Giants,Lucknow Super Giants,field,153,9,146,6,Sunrisers Hyderabad,Lucknow Super Giants,wickets,1
+953,2023,2023-04-24,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Mumbai Indians,Gujarat Titans,field,166,5,172,2,Mumbai Indians,Gujarat Titans,runs,6
+954,2023,2023-05-16,Kolkata,Eden Gardens,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,field,143,10,160,8,Chennai Super Kings,Kolkata Knight Riders,wickets,7
+955,2023,2023-05-28,Jaipur,Arun Jaitley Stadium,Delhi Capitals,Mumbai Indians,Mumbai Indians,bat,144,6,150,6,Delhi Capitals,Mumbai Indians,runs,6
+956,2023,2023-05-05,Mohali,"PCA Stadium, Mohali",Punjab Kings,Kolkata Knight Riders,Punjab Kings,field,153,2,154,6,Punjab Kings,Kolkata Knight Riders,wickets,3
+957,2023,2023-05-07,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Gujarat Titans,Gujarat Titans,bat,149,4,127,5,Royal Challengers Bengaluru,Gujarat Titans,runs,22
+958,2023,2023-05-27,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Delhi Capitals,Royal Challengers Bengaluru,field,137,3,138,4,Royal Challengers Bengaluru,Delhi Capitals,wickets,7
+959,2023,2023-03-17,Mumbai,Wankhede Stadium,Mumbai Indians,Chennai Super Kings,Mumbai Indians,bat,156,9,147,4,Mumbai Indians,Chennai Super Kings,runs,9
+960,2023,2023-03-08,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Kolkata Knight Riders,Kolkata Knight Riders,field,154,8,163,5,Kolkata Knight Riders,Gujarat Titans,runs,9
+961,2023,2023-04-21,Mohali,"PCA Stadium, Mohali",Punjab Kings,Delhi Capitals,Delhi Capitals,bat,150,8,156,3,Delhi Capitals,Punjab Kings,wickets,7
+962,2023,2023-04-21,Mohali,"PCA Stadium, Mohali",Punjab Kings,Royal Challengers Bengaluru,Royal Challengers Bengaluru,bat,141,3,164,3,Punjab Kings,Royal Challengers Bengaluru,runs,23
+963,2023,2023-05-06,Mumbai,Wankhede Stadium,Mumbai Indians,Gujarat Titans,Mumbai Indians,bat,194,9,166,6,Mumbai Indians,Gujarat Titans,runs,28
+964,2023,2023-05-28,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Lucknow Super Giants,Lucknow Super Giants,bat,219,4,169,3,Rajasthan Royals,Lucknow Super Giants,wickets,2
+965,2023,2023-05-27,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Punjab Kings,Gujarat Titans,bat,133,2,110,8,Gujarat Titans,Punjab Kings,wickets,2
+966,2023,2023-05-23,Mohali,"PCA Stadium, Mohali",Punjab Kings,Rajasthan Royals,Punjab Kings,field,141,5,163,3,Rajasthan Royals,Punjab Kings,runs,22
+967,2023,2023-05-07,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Punjab Kings,Punjab Kings,bat,108,3,138,2,Chennai Super Kings,Punjab Kings,runs,30
+968,2023,2023-05-10,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Lucknow Super Giants,Gujarat Titans,field,177,2,205,3,Gujarat Titans,Lucknow Super Giants,runs,28
+969,2023,2023-05-26,Delhi,Arun Jaitley Stadium,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,field,133,2,155,5,Kolkata Knight Riders,Delhi Capitals,wickets,1
+970,2023,2023-05-07,Lucknow,BRSABV Ekana Stadium,Lucknow Super Giants,Punjab Kings,Punjab Kings,field,158,7,142,10,Lucknow Super Giants,Punjab Kings,wickets,9
+971,2023,2023-03-20,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,bat,202,5,158,4,Chennai Super Kings,Mumbai Indians,wickets,4
+972,2023,2023-04-21,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Punjab Kings,Punjab Kings,field,192,8,158,3,Rajasthan Royals,Punjab Kings,wickets,5
+973,2023,2023-03-21,Hyderabad,Sawai Mansingh Stadium,Mumbai Indians,Royal Challengers Bengaluru,Mumbai Indians,field,136,8,158,4,Royal Challengers Bengaluru,Mumbai Indians,runs,22
+974,2023,2023-04-26,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Gujarat Titans,Chennai Super Kings,bat,199,10,153,4,Chennai Super Kings,Gujarat Titans,wickets,3
+975,2023,2023-05-04,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,bat,170,5,132,3,Delhi Capitals,Sunrisers Hyderabad,wickets,2
+976,2023,2023-03-28,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Sunrisers Hyderabad,Sunrisers Hyderabad,field,213,3,156,7,Royal Challengers Bengaluru,Sunrisers Hyderabad,wickets,5
+977,2023,2023-03-06,Delhi,Arun Jaitley Stadium,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,bat,179,8,118,5,Delhi Capitals,Rajasthan Royals,wickets,2
+978,2023,2023-05-09,Kolkata,Eden Gardens,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,field,169,9,135,3,Kolkata Knight Riders,Rajasthan Royals,wickets,5
+979,2023,2023-05-20,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,bat,145,8,144,4,Chennai Super Kings,Delhi Capitals,wickets,9
+980,2023,2023-03-13,Hyderabad,Sawai Mansingh Stadium,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,bat,152,10,130,4,Kolkata Knight Riders,Sunrisers Hyderabad,runs,22
+981,2023,2023-03-15,Lucknow,BRSABV Ekana Stadium,Lucknow Super Giants,Mumbai Indians,Mumbai Indians,field,166,7,142,5,Lucknow Super Giants,Mumbai Indians,wickets,8
+982,2023,2023-04-21,Hyderabad,Arun Jaitley Stadium,Delhi Capitals,Royal Challengers Bengaluru,Royal Challengers Bengaluru,bat,148,8,191,10,Royal Challengers Bengaluru,Delhi Capitals,runs,43
+983,2023,2023-03-06,Jaipur,BRSABV Ekana Stadium,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field,167,3,141,3,Kolkata Knight Riders,Rajasthan Royals,runs,26
+984,2023,2023-04-22,Mumbai,Wankhede Stadium,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,field,170,10,153,9,Mumbai Indians,Sunrisers Hyderabad,runs,17
+985,2023,2023-04-01,Lucknow,BRSABV Ekana Stadium,Lucknow Super Giants,Rajasthan Royals,Lucknow Super Giants,field,145,10,149,10,Lucknow Super Giants,Rajasthan Royals,runs,4
+986,2023,2023-05-22,Mohali,"PCA Stadium, Mohali",Punjab Kings,Chennai Super Kings,Punjab Kings,field,140,10,146,7,Chennai Super Kings,Punjab Kings,runs,6
+987,2023,2023-03-03,Mohali,"PCA Stadium, Mohali",Lucknow Super Giants,Punjab Kings,Lucknow Super Giants,bat,171,4,168,10,Punjab Kings,Lucknow Super Giants,runs,3
+988,2023,2023-04-04,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,field,148,8,150,9,Chennai Super Kings,Rajasthan Royals,wickets,3
+989,2024,2024-03-26,Mohali,"PCA Stadium, Mohali",Punjab Kings,Lucknow Super Giants,Lucknow Super Giants,field,164,8,133,4,Punjab Kings,Lucknow Super Giants,runs,31
+990,2024,2024-05-27,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Punjab Kings,Chennai Super Kings,field,190,2,153,5,Chennai Super Kings,Punjab Kings,runs,37
+991,2024,2024-04-08,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Sunrisers Hyderabad,Gujarat Titans,field,135,6,151,6,Gujarat Titans,Sunrisers Hyderabad,wickets,2
+992,2024,2024-05-27,Kolkata,Eden Gardens,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,field,164,3,181,6,Kolkata Knight Riders,Rajasthan Royals,runs,17
+993,2024,2024-03-28,Mumbai,Wankhede Stadium,Mumbai Indians,Punjab Kings,Punjab Kings,field,150,3,124,10,Mumbai Indians,Punjab Kings,runs,26
+994,2024,2024-03-14,Mumbai,Wankhede Stadium,Mumbai Indians,Rajasthan Royals,Mumbai Indians,bat,119,8,114,2,Mumbai Indians,Rajasthan Royals,wickets,4
+995,2024,2024-04-23,Kolkata,Eden Gardens,Kolkata Knight Riders,Gujarat Titans,Kolkata Knight Riders,field,153,2,130,8,Kolkata Knight Riders,Gujarat Titans,wickets,9
+996,2024,2024-04-04,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,bat,152,9,138,2,Chennai Super Kings,Kolkata Knight Riders,wickets,1
+997,2024,2024-03-02,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Delhi Capitals,Delhi Capitals,field,147,8,147,5,Delhi Capitals,Royal Challengers Bengaluru,wickets,1
+998,2024,2024-04-16,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,155,6,139,3,Chennai Super Kings,Sunrisers Hyderabad,wickets,3
+999,2024,2024-04-12,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Rajasthan Royals,Rajasthan Royals,field,172,2,150,10,Gujarat Titans,Rajasthan Royals,runs,22
+1000,2024,2024-05-09,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Royal Challengers Bengaluru,Royal Challengers Bengaluru,bat,200,10,180,7,Chennai Super Kings,Royal Challengers Bengaluru,runs,20
+1001,2024,2024-05-21,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,150,4,146,3,Sunrisers Hyderabad,Royal Challengers Bengaluru,runs,4
+1002,2024,2024-05-16,Lucknow,BRSABV Ekana Stadium,Lucknow Super Giants,Gujarat Titans,Lucknow Super Giants,bat,167,3,188,3,Gujarat Titans,Lucknow Super Giants,wickets,5
+1003,2024,2024-04-12,Ahmedabad,Narendra Modi Stadium,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,field,133,5,149,8,Mumbai Indians,Kolkata Knight Riders,wickets,9
+1004,2024,2024-05-26,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,bat,167,3,165,9,Mumbai Indians,Chennai Super Kings,wickets,9
+1005,2024,2024-05-02,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field,180,4,127,6,Kolkata Knight Riders,Rajasthan Royals,runs,53
+1006,2024,2024-03-15,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Kolkata Knight Riders,Royal Challengers Bengaluru,field,149,8,184,9,Kolkata Knight Riders,Royal Challengers Bengaluru,runs,35
+1007,2024,2024-03-01,Delhi,Arun Jaitley Stadium,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,172,8,171,8,Sunrisers Hyderabad,Delhi Capitals,wickets,4
+1008,2024,2024-03-10,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Royal Challengers Bengaluru,Rajasthan Royals,bat,184,10,183,9,Rajasthan Royals,Royal Challengers Bengaluru,wickets,5
+1009,2024,2024-04-02,Kolkata,Eden Gardens,Kolkata Knight Riders,Royal Challengers Bengaluru,Kolkata Knight Riders,field,131,2,141,10,Kolkata Knight Riders,Royal Challengers Bengaluru,runs,10
+1010,2024,2024-05-04,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,bat,119,2,128,5,Punjab Kings,Sunrisers Hyderabad,runs,9
+1011,2024,2024-05-18,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,bat,134,7,154,7,Mumbai Indians,Sunrisers Hyderabad,runs,20
+1012,2024,2024-05-27,Lucknow,BRSABV Ekana Stadium,Lucknow Super Giants,Kolkata Knight Riders,Lucknow Super Giants,field,134,6,172,7,Kolkata Knight Riders,Lucknow Super Giants,runs,38
+1013,2024,2024-05-22,Lucknow,BRSABV Ekana Stadium,Lucknow Super Giants,Punjab Kings,Punjab Kings,bat,170,6,163,4,Lucknow Super Giants,Punjab Kings,wickets,1
+1014,2024,2024-04-08,Lucknow,Arun Jaitley Stadium,Delhi Capitals,Royal Challengers Bengaluru,Delhi Capitals,field,124,8,160,6,Royal Challengers Bengaluru,Delhi Capitals,runs,36
+1015,2024,2024-05-24,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,field,177,8,183,4,Chennai Super Kings,Sunrisers Hyderabad,wickets,4
+1016,2024,2024-03-07,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,field,141,9,144,4,Delhi Capitals,Rajasthan Royals,wickets,3
+1017,2024,2024-04-22,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Chennai Super Kings,Royal Challengers Bengaluru,field,158,6,159,4,Chennai Super Kings,Royal Challengers Bengaluru,runs,1
+1018,2024,2024-03-24,Mohali,"PCA Stadium, Mohali",Punjab Kings,Gujarat Titans,Punjab Kings,field,146,8,146,5,Punjab Kings,Gujarat Titans,wickets,7
+1019,2024,2024-03-27,Kolkata,Eden Gardens,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,bat,146,8,118,8,Kolkata Knight Riders,Mumbai Indians,runs,28
+1020,2024,2024-05-20,Lucknow,BRSABV Ekana Stadium,Lucknow Super Giants,Mumbai Indians,Lucknow Super Giants,field,147,3,172,6,Lucknow Super Giants,Mumbai Indians,runs,25
+1021,2024,2024-03-05,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Royal Challengers Bengaluru,Gujarat Titans,field,119,3,163,10,Royal Challengers Bengaluru,Gujarat Titans,wickets,2
+1022,2024,2024-03-02,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Rajasthan Royals,Rajasthan Royals,bat,124,7,134,9,Rajasthan Royals,Royal Challengers Bengaluru,runs,10
+1023,2024,2024-03-18,Kolkata,Eden Gardens,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,bat,137,3,167,2,Kolkata Knight Riders,Delhi Capitals,runs,30
+1024,2024,2024-04-13,Kolkata,Eden Gardens,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,field,192,5,141,2,Kolkata Knight Riders,Chennai Super Kings,runs,51
+1025,2024,2024-03-08,Delhi,Arun Jaitley Stadium,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,field,207,8,177,3,Chennai Super Kings,Delhi Capitals,wickets,3
+1026,2024,2024-03-20,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Punjab Kings,Punjab Kings,field,128,7,108,3,Rajasthan Royals,Punjab Kings,wickets,2
+1027,2024,2024-05-22,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Gujarat Titans,Gujarat Titans,bat,171,4,175,8,Chennai Super Kings,Gujarat Titans,runs,4
+1028,2024,2024-04-26,Mumbai,Wankhede Stadium,Mumbai Indians,Gujarat Titans,Gujarat Titans,bat,213,3,140,6,Mumbai Indians,Gujarat Titans,wickets,6
+1029,2024,2024-04-15,Chennai,Arun Jaitley Stadium,Mumbai Indians,Lucknow Super Giants,Mumbai Indians,bat,168,4,145,4,Lucknow Super Giants,Mumbai Indians,wickets,3
+1030,2024,2024-03-11,Delhi,Arun Jaitley Stadium,Delhi Capitals,Gujarat Titans,Gujarat Titans,field,166,3,155,8,Gujarat Titans,Delhi Capitals,wickets,3
+1031,2024,2024-05-08,Jaipur,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Sunrisers Hyderabad,Sunrisers Hyderabad,field,126,9,112,8,Royal Challengers Bengaluru,Sunrisers Hyderabad,wickets,3
+1032,2024,2024-04-03,Mohali,"PCA Stadium, Mohali",Punjab Kings,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,123,9,141,10,Royal Challengers Bengaluru,Punjab Kings,runs,18
+1033,2024,2024-04-01,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Lucknow Super Giants,Lucknow Super Giants,bat,153,5,167,3,Gujarat Titans,Lucknow Super Giants,runs,14
+1034,2024,2024-03-12,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,field,130,9,177,4,Chennai Super Kings,Rajasthan Royals,runs,47
+1035,2024,2024-03-27,Mohali,"PCA Stadium, Mohali",Punjab Kings,Mumbai Indians,Punjab Kings,bat,123,10,118,8,Punjab Kings,Mumbai Indians,runs,5
+1036,2024,2024-05-14,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Lucknow Super Giants,Chennai Super Kings,field,189,4,162,8,Chennai Super Kings,Lucknow Super Giants,runs,27
+1037,2024,2024-03-05,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Gujarat Titans,Rajasthan Royals,field,148,3,190,9,Rajasthan Royals,Gujarat Titans,runs,42
+1038,2024,2024-03-16,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Mumbai Indians,Royal Challengers Bengaluru,bat,131,2,97,8,Royal Challengers Bengaluru,Mumbai Indians,runs,34
+1039,2024,2024-04-04,Mumbai,Wankhede Stadium,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,field,152,7,131,9,Mumbai Indians,Sunrisers Hyderabad,runs,21
+1040,2024,2024-04-27,Lucknow,BRSABV Ekana Stadium,Lucknow Super Giants,Sunrisers Hyderabad,Lucknow Super Giants,field,149,10,155,4,Sunrisers Hyderabad,Lucknow Super Giants,runs,6
+1041,2024,2024-04-06,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Punjab Kings,Punjab Kings,field,174,6,155,10,Gujarat Titans,Punjab Kings,wickets,4
+1042,2024,2024-03-13,Mohali,"PCA Stadium, Mohali",Punjab Kings,Rajasthan Royals,Punjab Kings,bat,169,4,169,5,Rajasthan Royals,Punjab Kings,wickets,1
+1043,2024,2024-04-06,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Lucknow Super Giants,Rajasthan Royals,field,148,9,164,9,Rajasthan Royals,Lucknow Super Giants,wickets,7
+1044,2024,2024-03-03,Delhi,Arun Jaitley Stadium,Delhi Capitals,Punjab Kings,Punjab Kings,field,174,5,138,6,Punjab Kings,Delhi Capitals,runs,36
+1045,2024,2024-03-07,Mohali,"PCA Stadium, Mohali",Punjab Kings,Chennai Super Kings,Chennai Super Kings,field,202,6,170,4,Punjab Kings,Chennai Super Kings,runs,32
+1046,2024,2024-04-03,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Mumbai Indians,Mumbai Indians,bat,155,5,143,2,Rajasthan Royals,Mumbai Indians,runs,12
+1047,2024,2024-04-25,Mumbai,Eden Gardens,Kolkata Knight Riders,Lucknow Super Giants,Lucknow Super Giants,field,168,3,157,6,Kolkata Knight Riders,Lucknow Super Giants,runs,11
+1048,2024,2024-05-22,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Gujarat Titans,Gujarat Titans,bat,114,7,180,8,Royal Challengers Bengaluru,Gujarat Titans,wickets,3
+1049,2024,2024-03-19,Chennai,MA Chidambaram Stadium,Chennai Super Kings,Delhi Capitals,Delhi Capitals,field,173,10,169,3,Delhi Capitals,Chennai Super Kings,runs,4
+1050,2024,2024-03-22,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Delhi Capitals,Delhi Capitals,field,134,2,106,6,Gujarat Titans,Delhi Capitals,runs,28
+1051,2024,2024-05-06,Mumbai,Wankhede Stadium,Mumbai Indians,Delhi Capitals,Mumbai Indians,bat,141,5,120,5,Delhi Capitals,Mumbai Indians,runs,21
+1052,2024,2024-03-23,Mohali,"PCA Stadium, Mohali",Delhi Capitals,Lucknow Super Giants,Lucknow Super Giants,field,152,7,147,6,Delhi Capitals,Lucknow Super Giants,wickets,7
+1053,2024,2024-03-05,Lucknow,BRSABV Ekana Stadium,Lucknow Super Giants,Rajasthan Royals,Rajasthan Royals,field,156,3,152,4,Lucknow Super Giants,Rajasthan Royals,wickets,2
+1054,2024,2024-04-11,Kolkata,Eden Gardens,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,field,162,3,148,9,Kolkata Knight Riders,Sunrisers Hyderabad,runs,14
+1055,2024,2024-03-06,Bengaluru,M. Chinnaswamy Stadium,Royal Challengers Bengaluru,Lucknow Super Giants,Lucknow Super Giants,bat,182,6,168,7,Royal Challengers Bengaluru,Lucknow Super Giants,wickets,2
+1056,2024,2024-03-19,Jaipur,Sawai Mansingh Stadium,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,160,9,203,6,Rajasthan Royals,Sunrisers Hyderabad,wickets,3
+1057,2024,2024-04-12,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Kolkata Knight Riders,Kolkata Knight Riders,field,172,8,154,8,Kolkata Knight Riders,Gujarat Titans,runs,18
+1058,2024,2024-05-02,Delhi,Arun Jaitley Stadium,Delhi Capitals,Mumbai Indians,Mumbai Indians,field,169,8,175,10,Mumbai Indians,Delhi Capitals,wickets,5
+1059,2024,2024-03-28,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Sunrisers Hyderabad,Gujarat Titans,field,147,5,197,10,Sunrisers Hyderabad,Gujarat Titans,runs,50
+1060,2024,2024-05-03,Kolkata,Eden Gardens,Kolkata Knight Riders,Lucknow Super Giants,Lucknow Super Giants,field,148,3,135,5,Kolkata Knight Riders,Lucknow Super Giants,wickets,8
+1061,2024,2024-03-24,Ahmedabad,Narendra Modi Stadium,Gujarat Titans,Kolkata Knight Riders,Kolkata Knight Riders,field,158,9,166,3,Kolkata Knight Riders,Gujarat Titans,runs,8
+1062,2024,2024-04-11,Hyderabad,Rajiv Gandhi Intl. Stadium,Sunrisers Hyderabad,Lucknow Super Giants,Lucknow Super Giants,field,191,5,163,8,Sunrisers Hyderabad,Lucknow Super Giants,wickets,2
